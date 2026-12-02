@@ -1,0 +1,579 @@
+[
+  null,
+  {
+    "id": 1,
+    "atypeId": 5,
+    "description": "Možno použiť fintu dzig do hlavy.\n",
+    "etypeId": 2,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 43,
+        "dataId": 5,
+        "value": 1
+      }
+    ],
+    "iconIndex": 147,
+    "name": "Pästný štít",
+    "note": "<English Translation>\n[name]:Buckler\n[description]:Can perform Shield Bash.\n</English Translation>\n<Russian Translation>\n[name]:Баклер\n[description]:Позволяет нанести удар по голове.\n</Russian Translation>\n<Polish Translation>\n[name]:Puklerz\n[description]:Można wykonać uderzenie tarczą.\n</Polish Translation>\n<Japanese Translation>\n[name]:円盾\n[description]:「盾突き」ができるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Broquel\n[description]:Puede realizar un golpe de escudo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Broquel\n[description]:Pode realizar a ação \"Golpe de Escudo\".\n</BR-PT Translation>\n<German Translation>\n[name]:Faustschild\n[description]:Kann Schildstoß durchführen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Кулачний щит\n[description]:Ним можна виконати дзиґу в голову.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:버클러\n[description]:방패 치기를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 80
+  },
+  {
+    "id": 2,
+    "atypeId": 1,
+    "description": "Prešívaná čiapka.",
+    "etypeId": 3,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.05
+      }
+    ],
+    "iconIndex": 130,
+    "name": "Batvat",
+    "note": "<English Translation>\n[name]:Arming cap\n[description]:Padded headgear.\n\n</English Translation>\n<Russian Translation>\n[name]:Батват\n[description]:Стёганая шапка.\n</Russian Translation>\n<Polish Translation>\n[name]:Pikowany czepiec\n[description]:Pikowana czapka.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:キャップ装備\n[description]:パッド入りのキャップ。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Cofia d'armar\n[description]:Gorro acolchado.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Capuz acolchoado.\n[description]:Capuz acolchoado para armadura.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Lederkappe\n[description]:Gehärtetes Leder.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Підшоломник\n[description]:Стьобана шапка.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:누빔 두건\n[description]:솜을 누빈 머리쓰개.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 50
+  },
+  {
+    "id": 3,
+    "atypeId": 1,
+    "description": "Prešívaný kabát",
+    "etypeId": 4,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.08
+      }
+    ],
+    "iconIndex": 135,
+    "name": "Gambeson",
+    "note": "<English Translation>\n[name]:Arming doublet\n[description]:Padded coat.\n\n</English Translation>\n<Russian Translation>\n[name]:Гамбезон\n[description]:Стёганая куртка.\n</Russian Translation>\n<Polish Translation>\n[name]:Przeszywanica\n[description]:Pikowana kurta.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:ブレーサー\n[description]:中綿入りコート。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Gambesón\n[description]:Prenda acolchada.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Gibão de armadura\n[description]:Casaco acolchoado para armadura.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Lederwams\n[description]:Gefütterter Mantel.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Ґамбезон\n[description]:Cтьобане пальто.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:누비 갑옷\n[description]:솜을 누빈 겉옷.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 60
+  },
+  {
+    "id": 4,
+    "atypeId": 1,
+    "description": "Z čistého striebra.",
+    "etypeId": 5,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.03
+      }
+    ],
+    "iconIndex": 145,
+    "name": "Prsteň",
+    "note": "<English Translation>\n[name]:Ring\n[description]:Silver ring.\n\n</English Translation>\n<Russian Translation>\n[name]:Перстень\n[description]:Из чистого серебра.\n</Russian Translation>\n<Polish Translation>\n[name]:Pierścień\n[description]:Z czystego srebra.\n</Polish Translation>\n<Japanese Translation>\n[name]:指輪\n[description]:銀の指輪。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Anillo\n[description]:Anillo de plata.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Anel\n[description]:Anel de prata.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Ring\n[description]:Silberner Ring.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Перстень\n[description]:Із чистого срібла.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:반지\n[description]:은반지.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 80
+  },
+  {
+    "id": 5,
+    "atypeId": 1,
+    "description": "Oceľová helma dobrej kvality",
+    "etypeId": 3,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.18
+      }
+    ],
+    "iconIndex": 132,
+    "name": "Šalier",
+    "note": "<English Translation>\n[name]:Sallet\n[description]:Steel helmet of good quality.\n\n</English Translation>\n<Russian Translation>\n[name]:Саллер\n[description]:Стальной шлем хорошего качества.\n</Russian Translation>\n<Polish Translation>\n[name]:Salada\n[description]:Stalowy hełm dobrej jakości.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:サレット\n[description]:鋼鉄ヘルメット。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Celada\n[description]:Casco de acero de buena calidad.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Sallet\n[description]:Elmo de aço de boa qualidade.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Sallet\n[description]:Stählerner Helm von guter Schmiedekunst.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Салад\n[description]:Якісний шолом зі сталі.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:샐릿 투구\n[description]:질 좋은 강철 투구.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 160
+  },
+  {
+    "id": 6,
+    "atypeId": 1,
+    "description": "Hrudný pancier",
+    "etypeId": 4,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.25
+      }
+    ],
+    "iconIndex": 137,
+    "name": "Kyrys",
+    "note": "<English Translation>\n[name]:Cuirass\n[description]:Steel torso armour.\n\n</English Translation>\n<Russian Translation>\n[name]:Кираса\n[description]:Нагрудная часть брони.\n</Russian Translation>\n<Polish Translation>\n[name]:Kirys\n[description]:Stalowy napierśnik.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:胸甲\n[description]:鋼鉄の胴鎧。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Coraza\n[description]:Armadura de acero para el torso.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Couraça\n[description]:Armadura de aço para o torso.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Kürass\n[description]:Stählerne Torsorüstung.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Кіраса\n[description]:Нагрудна броня.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:흉갑\n[description]:강철 몸통 갑옷.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 200
+  },
+  {
+    "id": 7,
+    "atypeId": 5,
+    "description": "Veľký štít.\nMožno použiť fintu dzig do hlavy.",
+    "etypeId": 2,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.08
+      },
+      {
+        "code": 43,
+        "dataId": 5,
+        "value": 1
+      }
+    ],
+    "iconIndex": 128,
+    "name": "Štít",
+    "note": "<English Translation>\n[name]:Large shield\n[description]:Can perform Shield Bash.\n</English Translation>\n<Russian Translation>\n[name]:Щит\n[description]:Большой щит.\nПозволяет нанести удар по голове.\n</Russian Translation>\n<Polish Translation>\n[name]:Duża tarcza\n[description]:Można wykonać uderzenie tarczą.\n</Polish Translation>\n<Japanese Translation>\n[name]:大型シールド\n[description]:「シールドバッシュ」を使用できるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Escudo grande\n[description]:Puede realizar un golpe de escudo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Escudo grande.\n[description]:Pode realizar a ação \"Golpe de Escudo\".\n</BR-PT Translation>\n<German Translation>\n[name]:Großes Schild\n[description]:Kann Schildstoß durchführen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Щит\n[description]:Великий щит.\nНим можна виконати дзиґу в голову.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:큰 방패\n[description]:방패 치기를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 200
+  },
+  {
+    "id": 8,
+    "atypeId": 1,
+    "description": "Medený drôt zakrútený do tvaru prsteňa.\nZvyšuje šancu na úhyb.",
+    "etypeId": 5,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.1
+      }
+    ],
+    "iconIndex": 145,
+    "name": "Žebrákov prsteň",
+    "note": "<English Translation>\n[name]:Beggar's ring\n[description]:Copper wire shaped into a circle.\nIncreases evasion rate.\n</English Translation>\n<Russian Translation>\n[name]:Кольцо нищего\n[description]:Медная проволока, скрученная в форме кольца.\nУвеличивает вероятность уклонения.\n</Russian Translation>\n<Polish Translation>\n[name]:Pierścień żebraka\n[description]:Miedziany drut zwinięty w kółko.\nZwiększa szansę na ucieczkę.\n</Polish Translation>\n<Japanese Translation>\n[name]:乞食の指輪\n[description]:銅線で作られた輪。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Anillo del pedigüeño\n[description]:Alambre de cobre en forma circular. Aumenta la evasión.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Anel de mendigo\n[description]:Fio de cobre em forma de círculo.\nAumenta a taxa de evasão.\n</BR-PT Translation>\n<German Translation>\n[name]:Ring des Bettlers\n[description]:Kupferdraht, in einen Kreis gedreht.\nErhöht Ausweichrate.\n</German Translation>\n<Ukrainian Translation>\n[name]:Перстень жебрака\n[description]:Мідний дріт, що був скручений у формі кільця.\nЗбільшує шанс ухилення.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:거지의 반지\n[description]:구리 철사를 동그랗게 만든 것.\n회피율이 오른다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 80
+  },
+  {
+    "id": 9,
+    "atypeId": 1,
+    "description": "Možno sním použiť očistu.",
+    "etypeId": 5,
+    "traits": [
+      {
+        "code": 43,
+        "dataId": 24,
+        "value": 1
+      }
+    ],
+    "iconIndex": 146,
+    "name": "Medailón",
+    "note": "<English Translation>\n[description]:\nAllows the use of Purge.\n</English Translation>\n<Russian Translation>\n[name]:Медальон\n[description]:Можно использовать для очищения.\n</Russian Translation>\n<Polish Translation>\n[name]:Medalion\n[description]:\nUmożliwia użycie Oczyszczenia.\n</Polish Translation>\n<Japanese Translation>\n[description]:\n「デスペル」を使用できるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[description]:\nSe usa para purgar los males.\n</Spanish Translation>\n<BR-PT Translation>\n[description]:\nPermite realizar a ação \"Purgar\".\n</BR-PT Translation>\n<German Translation>\n[description]:\nErlaubt es dem Träger, Säuberung durchzuführen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Медальйон\n[description]:Дає змогу використовувати очищення.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:메달\n[description]:\n정화를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 200
+  },
+  {
+    "id": 10,
+    "atypeId": 1,
+    "description": "Prachprostá vlnená halena.",
+    "etypeId": 4,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "iconIndex": 134,
+    "name": "Halena",
+    "note": "<English Translation>\n[name]:Tunic\n[description]:Your average woolen tunic.\n\n</English Translation>\n<Russian Translation>\n[name]:Туника\n[description]:Пыльная шерстяная туника.\n</Russian Translation>\n<Polish Translation>\n[name]:Tunika\n[description]:Przeciętna wełniana tunika.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:チュニック\n[description]:普通のウールチュニック。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Túnica\n[description]:Túnica de lana corriente.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Túnica\n[description]:Sua túnica de lã comum.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Tunika\n[description]:Die durchschnittliche wollene Tunika.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Сорочка\n[description]:Проста вовняна сорочка.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:튜닉\n[description]:평범한 모직 튜닉.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 30
+  },
+  {
+    "id": 11,
+    "atypeId": 1,
+    "description": "Táto helma dávno nie je v móde. Predsa, nájdu sa taký čo ju využívajú.",
+    "etypeId": 3,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.12
+      }
+    ],
+    "iconIndex": 131,
+    "name": "Starý šlap",
+    "note": "<English Translation>\n[name]:Old bascinet\n[description]:Old type of helmet. May still be of use.\n\n</English Translation>\n<Russian Translation>\n[name]:Старый распутник\n[description]:Этот шлем уже давно вышел из моды. Правда, найдутся такие, кто до сих пор его носят.\n</Russian Translation>\n<Polish Translation>\n[name]:Stary basinet\n[description]:Takie hełmy dawno nie są w modzie. Ale znajdą się tacy, co go wykorzystają.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:古いヘルメット。 \n[description]:ヘルメットの旧モデル。 まだ使えそうだ。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Bacinete deslucido\n[description]:Casco viejo. Todavía puede ser de uso.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Bacinete antigo\n[description]:Tipo antigo de elmo. Ainda pode ser útil.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Altes Baskinet\n[description]:Alter Helm. Könnte noch einen Nutzen haben.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Старий бацинет\n[description]:Цей шолом давно вийшов з моди. Але все ще є ті, хто ним користується.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:낡은 바시넷 투구\n[description]:옛날식 투구. 아직 쓸 만할지도.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 100
+  },
+  {
+    "id": 12,
+    "atypeId": 1,
+    "description": "Najmodernejšia zbraň.\nMožno použiť fintu strela.",
+    "etypeId": 7,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 43,
+        "dataId": 9,
+        "value": 1
+      }
+    ],
+    "iconIndex": 104,
+    "name": "Arkebuza",
+    "note": "<English Translation>\n[name]:Arquebus\n[description]:Latest gunpowder weapon.\nCan perform Gunshot.\n</English Translation>\n<Russian Translation>\n[name]:Аркебуза\n[description]:Самое современное оружее.\nПозволяет нанести точный выстрел.\n</Russian Translation>\n<Polish Translation>\n[name]:Arkebuz\n[description]:Najnowocześniejsza broń.\nMożna wykonać wystrzał.\n</Polish Translation>\n<Japanese Translation>\n[name]:アーケバス\n[description]:火薬兵器の最新モデル。 \n銃攻撃ができるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Arcabuz\n[description]:La más moderna arma de pólvora.\nDispara a voluntad.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Arcabuz\n[description]:A mais recente arma de pólvora.\nPode realizar a ação \"Tiro com Arma\".\n</BR-PT Translation>\n<German Translation>\n[name]:Arkebuse\n[description]:Der neuste Schrei.\nKann einen Schuss ausführen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Аркебуза\n[description]:Найсучасніша зброя.\nДає змогу здійснити фінт «постріл».\n</Ukrainian Translation>\n<Korean Translation>\n[name]:아르케부스\n[description]:최신 화약 무기.\n사격을 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    "price": 500
+  },
+  {
+    "id": 13,
+    "atypeId": 1,
+    "description": "Lovecký typ. Môže vystreliť oko.\n",
+    "etypeId": 7,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 43,
+        "dataId": 25,
+        "value": 1
+      }
+    ],
+    "iconIndex": 106,
+    "name": "Luk",
+    "note": "<English Translation>\n[name]:Bow\n[description]:Hunting sort.\nCan perform Bow Shot.\n</English Translation>\n<Russian Translation>\n[name]:Лук\n[description]:Охотничий тип. Можно попасть в глаз врагу.\n\n</Russian Translation>\n<Polish Translation>\n[name]:Łuk\n[description]:Typ łowiecki.\nMożna strzelić w oko.\n</Polish Translation>\n<Japanese Translation>\n[name]:弓\n[description]:もともと狩猟に使われていた。 \n弓攻撃ができるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Arco\n[description]:Se usa para cazar.\nDispara a voluntad.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Arco\n[description]:Tipo de caça.\nPode realizar a ação \"Tiro com Arco\".\n</BR-PT Translation>\n<German Translation>\n[name]:Bogen\n[description]:Jagdbogen.\nKann auf den Feind schießen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Лук\n[description]:Мисливський. Ним і в око можна поцілити.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:활\n[description]:사냥용 활.\n활 쏘기를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    "price": 100
+  },
+  {
+    "id": 14,
+    "atypeId": 1,
+    "description": "Ani v zbroji nie je človek v bezpečí proti tejto zbrani.",
+    "etypeId": 7,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 43,
+        "dataId": 26,
+        "value": 1
+      }
+    ],
+    "iconIndex": 105,
+    "name": "Kuša",
+    "note": "<English Translation>\n[name]:Crossbow\n[description]:Even knights quiver around this weapon.\nCan perform Crossbow Shot.\n</English Translation>\n<Russian Translation>\n[name]:Арбалет\n[description]:Против него не устоять даже в доспехах.\n</Russian Translation>\n<Polish Translation>\n[name]:Kusza\n[description]:Nawet zbroja nie zapewni przed nią bezpieczeństwa.\nMożna wykonać strzał z kuszy.\n</Polish Translation>\n<Japanese Translation>\n[name]:クロスボウ\n[description]:騎士も恐れる武器。 \nクロスボウ攻撃できるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Ballesta\n[description]:Hasta los caballeros sienten desasosiego al ver aquesta arma.\nDispara a voluntad.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Balestra\n[description]:Até os cavaleiros tremem diante desta arma.\nPode realizar a ação \"Tiro com Balestra\".\n</BR-PT Translation>\n<German Translation>\n[name]:Armbrust\n[description]:Sogar Ritter zittern beim Anblick dieser Waffe.\nKann auf den Feind schießen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Самостріл\n[description]:Навіть людина в броні не є в безпеці від цієї зброї.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:석궁\n[description]:기사들도 이 무기 앞에선 벌벌 떤다.\n석궁 쏘기를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "price": 250
+  },
+  {
+    "id": 15,
+    "atypeId": 1,
+    "description": "Širokánsky zlatý prsteň.\nKeď ním otočíš, zbaví ťa neduhov.",
+    "etypeId": 5,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.08
+      },
+      {
+        "code": 43,
+        "dataId": 23,
+        "value": 1
+      }
+    ],
+    "iconIndex": 144,
+    "name": "Prsteň vôle",
+    "note": "<English Translation>\n[name]:Ring of will\n[description]:Massive golden ring.\nCan perform Purge.\n</English Translation>\n<Russian Translation>\n[name]:Перстень воли\n[description]:Широкий золотой перстень.\nПри вращении избавляет от всех отрицательных эффектов.\n</Russian Translation>\n<Polish Translation>\n[name]:Pierścień woli\n[description]:Ogromny złoty pierścień.\nGdy go obrócisz, uwolni cię od chorób.\n</Polish Translation>\n<Japanese Translation>\n[name]:意志の指輪\n[description]:巨大な金の指輪。 \n「デスペル」を使用できるようになる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Anillo de la voluntad\n[description]:Imponente anillo de oro.\nSe usa para purgar los males.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Anel da vontade\n[description]:Anel dourado maciço.\nPode realizar a ação \"Purgar\".\n</BR-PT Translation>\n<German Translation>\n[name]:Ring des Willens\n[description]:Massivgoldener Ring.\nKann Säuberung durchführen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Перстень волі\n[description]:Широкий золотий перстеник.\nОберніть його, й він очистить вас від недугів.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:의지의 반지\n[description]:묵직한 금반지.\n정화를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 200
+  },
+  {
+    "id": 16,
+    "atypeId": 1,
+    "description": "Táto zbroj je z dielne ozajstného majstra.\nNemožno omráčiť toho, kto má takú na sebe.",
+    "etypeId": 4,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.3
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      }
+    ],
+    "iconIndex": 138,
+    "name": "Kalený kyrys",
+    "note": "<English Translation>\n[name]:Well tempered cuirass\n[description]:This armor is a masterwork!\nIts user cannot be stunned.\n</English Translation>\n<Russian Translation>\n[name]:Закалённая кираса\n[description]:Работа настоящего мастера.\nНосящего кирасу невозможно оглушить.\n</Russian Translation>\n<Polish Translation>\n[name]:Dobrze zahartowany kirys\n[description]:Mistrzowska robota.\nNie można ogłuszyć kogoś, kto ma go na sobie.\n</Polish Translation>\n<Japanese Translation>\n[name]:上質なブレストプレイト\n[description]:立派な鎧！ \nスタン効果を防ぐ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Coraza templada\n[description]:Obra de una leyenda de la artesanía.\nQuien la porte, no vacilará.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Couraça bem-temperada\n[description]:Esta armadura é uma obra-prima!\nO usuário não pode ser atordoado.\n</BR-PT Translation>\n<German Translation>\n[name]:Gut gehärteter Kürass\n[description]:Diese Rüstung ist Meisterhandwerk!\nIhr Träger entgeht jeder Verwirrung.\n</German Translation>\n<Ukrainian Translation>\n[name]:Гартована кіраса\n[description]:Ці обладунки з майстерні справжнього майстра.\nЇх носія неможливо приголомшити.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:담금질한 흉갑\n[description]:이 갑옷은 걸작이다!\n착용자는 기절하지 않는다.\n</Korean Translation>",
+    "params": [
+      0,
+      1,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 400
+  },
+  {
+    "id": 17,
+    "atypeId": 1,
+    "description": "Táto helma je z dielne ozajstného majstra.\nNemožno oslepiť toho, kto ju nosí.",
+    "etypeId": 3,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.24
+      },
+      {
+        "code": 14,
+        "dataId": 5,
+        "value": 1
+      }
+    ],
+    "iconIndex": 136,
+    "name": "Kalený šalier",
+    "note": "<English Translation>\n[name]:Well tempered sallet\n[description]:This helmet is a masterwork!\nIts user cannot be blinded.\n</English Translation>\n<Russian Translation>\n[name]:Закалённый шлем\n[description]:Работа настоящего мастера.\nНосящего шлем невозможно ослепить.\n</Russian Translation>\n<Polish Translation>\n[name]:Dobrze zaharatowana salada\n[description]:Mistrzowska robota.\nNie można oślepić kogoś, kto ma ją na sobie.\n</Polish Translation>\n<Japanese Translation>\n[name]:丈夫なヘルメット\n[description]:立派な鎧！ \n盲目効果を防ぐ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Celada templada\n[description]:Obra de una leyenda de la artesanía.\nQuien la porte, no será cegado.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Sallet bem-temperado\n[description]:Este elmo é uma obra-prima!\nO usuário não pode ser cegado.\n</BR-PT Translation>\n<German Translation>\n[name]:Gut gehärtetes Sallet\n[description]:Dieser Helm ist Meisterhandwerk!\nSein Nutzer kann niemals erblinden.\n</German Translation>\n<Ukrainian Translation>\n[name]:Гартований салад\n[description]:Цей шолом з майстерні справжнього майстра.\nЙого носія неможливо засліпити.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:담금질한 샐릿 투구\n[description]:이 투구는 걸작이다!\n착용자는 눈이 멀지 않는다.\n</Korean Translation>",
+    "params": [
+      0,
+      1,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 300
+  },
+  {
+    "id": 18,
+    "atypeId": 5,
+    "description": "Nemožno krvácať človeku, čo drží tento štít.\nMožno použiť fintu dzig do hlavy.",
+    "etypeId": 2,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.12
+      },
+      {
+        "code": 43,
+        "dataId": 5,
+        "value": 1
+      },
+      {
+        "code": 14,
+        "dataId": 4,
+        "value": 1
+      }
+    ],
+    "iconIndex": 129,
+    "name": "Pavéza",
+    "note": "<English Translation>\n[name]:Pavise\n[description]:Big, oblong shield.\nPrevents bleeding.\n</English Translation>\n<Russian Translation>\n[name]:Павеза\n[description]:Держащему щит не страшно кровотечение.\nПозволяет нанести удар по голове.\n</Russian Translation>\n<Polish Translation>\n[name]:Pawęż\n[description]:Nie można wywołać krwawienia u kogoś, kto go używa.\nNadal można dźgnąć go w głowę.\n</Polish Translation>\n<Japanese Translation>\n[name]:パヴィース\n[description]:長方形のシールド。 \n出血効果を防ぐ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Pavés\n[description]:Escudo grande y oblongo.\nQuien lo porte, no sangrará.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Pavês\n[description]:Escudo grande e oblongo.\nEvita hemorragia.\n</BR-PT Translation>\n<German Translation>\n[name]:Pavise\n[description]:Großes, hölzernes Schild.\nBeugt Blutungen vor.\n</German Translation>\n<Ukrainian Translation>\n[name]:Павеза\n[description]:Людина, яка тримає цей щит, не може кровоточити.\nНим можна виконати дзиґу в голову.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:대형 방패\n[description]:크고 길쭉한 방패.\n출혈을 막아 준다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 500
+  }
+]

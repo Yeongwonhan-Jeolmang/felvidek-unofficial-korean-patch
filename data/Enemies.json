@@ -1,0 +1,3325 @@
+[
+  null,
+  {
+    "id": 1,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 20
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 20
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "koltista samo",
+    "dropItems": [
+      {
+        "kind": 3,
+        "dataId": 2,
+        "denominator": 3
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 20,
+    "name": "Kultista agitátor",
+    "note": "<English Translation>\n[name]:Cultist agitator\n</English Translation>\n<Russian Translation>\n[name]:Агитатор-культист\n</Russian Translation>\n<Polish Translation>\n[name]:Kultysta podżegacz\n</Polish Translation>\n<Japanese Translation>\n[name]:フス派の扇動者\n</Japanese Translation>\n<Spanish Translation>\n[name]:Cultista agitador\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cultista agitador\n</BR-PT Translation>\n<German Translation>\n[name]:Kultistischer Agitator\n</German Translation>\n<Ukrainian Translation>\n[name]:Сектант агітатор\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사교도 선동꾼\n</Korean Translation>",
+    "params": [
+      130,
+      0,
+      43,
+      4,
+      1,
+      1,
+      10,
+      30
+    ]
+  },
+  {
+    "id": 2,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okozub 4",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 5
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Škrata",
+    "note": "<English Translation>\n[name]:Loathsome thing\n</English Translation>\n<Russian Translation>\n[name]:Чудовище\n</Russian Translation>\n<Polish Translation>\n[name]:Odrażająca bestia\n</Polish Translation>\n<Japanese Translation>\n[name]:惨めな生き物\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ser inmundo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Coisa repugnante\n</BR-PT Translation>\n<German Translation>\n[name]:Abscheulichkeit\n</German Translation>\n<Ukrainian Translation>\n[name]:Гилець\n</Ukrainian Translation>\n<Korean Translation>\n[name]:혐오스러운 것\n</Korean Translation>",
+    "params": [
+      130,
+      0,
+      55,
+      12,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 3,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "koltista matos",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "Matos",
+    "note": "<English Translation>\n[name]:\n</English Translation>\n<Polish Translation>\n[name]:Matos\n</Polish Translation>\n<Ukrainian Translation>\n[name]:Матос\n</Ukrainian Translation>\n<Korean Translation>\n[name]:마토시\n</Korean Translation>",
+    "params": [
+      110,
+      0,
+      44,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 4,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 14
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 14
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "Marek",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 1
+      },
+      {
+        "kind": 2,
+        "dataId": 4,
+        "denominator": 1
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "Marek",
+    "note": "<English Translation>\n[name]:Marek\n</English Translation>\n<Russian Translation>\n[name]:Марек\n</Russian Translation>\n<Polish Translation>\n[name]:Marek\n</Polish Translation>\n<Japanese Translation>\n[name]:マレク\n</Japanese Translation>\n<Spanish Translation>\n[name]:Marek\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Marek\n</BR-PT Translation>\n<German Translation>\n[name]:Marek\n</German Translation>\n<Ukrainian Translation>\n[name]:Марек\n</Ukrainian Translation>\n<Korean Translation>\n[name]:마레크\n</Korean Translation>",
+    "params": [
+      240,
+      0,
+      50,
+      22,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 5,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 7
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 3
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 4,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 7
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 4,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 3
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 4,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 4,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "zlomocnik maximalny",
+    "dropItems": [
+      {
+        "kind": 3,
+        "dataId": 16,
+        "denominator": 1
+      },
+      {
+        "kind": 2,
+        "dataId": 4,
+        "denominator": 1
+      },
+      {
+        "kind": 3,
+        "dataId": 17,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      },
+      {
+        "code": 14,
+        "dataId": 5,
+        "value": 1
+      }
+    ],
+    "gold": 500,
+    "name": "Ahriman",
+    "note": "<English Translation>\n[name]:Ahriman\n</English Translation>\n<Russian Translation>\n[name]:Ахриман\n</Russian Translation>\n<Polish Translation>\n[name]:Ahriman\n</Polish Translation>\n<Japanese Translation>\n[name]:アーリマン\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ahriman\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Arimane\n</BR-PT Translation>\n<German Translation>\n[name]:Ahriman\n</German Translation>\n<Ukrainian Translation>\n[name]:Ахріман\n</Ukrainian Translation>\n<Korean Translation>\n[name]:아리만\n</Korean Translation>",
+    "params": [
+      777,
+      0,
+      90,
+      22,
+      10,
+      50,
+      100,
+      10
+    ]
+  },
+  {
+    "id": 6,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 11
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "tlk",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "kind": 1,
+        "dataId": 4,
+        "denominator": 1
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 10,
+    "name": "Ožran",
+    "note": "<English Translation>\n[name]:Drunkard\n</English Translation>\n<Russian Translation>\n[name]:Трудяга\n</Russian Translation>\n<Polish Translation>\n[name]:Moczymorda\n</Polish Translation>\n<Japanese Translation>\n[name]:酔っ払い\n</Japanese Translation>\n<Spanish Translation>\n[name]:Beodo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Beberrão\n</BR-PT Translation>\n<German Translation>\n[name]:Säufer\n</German Translation>\n<Ukrainian Translation>\n[name]:Пияк\n</Ukrainian Translation>\n<Korean Translation>\n[name]:주정뱅이\n</Korean Translation>",
+    "params": [
+      50,
+      0,
+      40,
+      2,
+      15,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 7,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 14
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 14
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bohdan 3",
+    "dropItems": [
+      {
+        "kind": 2,
+        "dataId": 4,
+        "denominator": 1
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 1
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 1.05
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.15
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      }
+    ],
+    "gold": 100,
+    "name": "Zemepán",
+    "note": "<English Translation>\n[name]:\n</English Translation>\n<Polish Translation>\n[name]:Jaśniepan\n</Polish Translation>\n<Japanese Translation>\n[name]:領主\n</Japanese Translation>\n<Spanish Translation>\n[name]:Terrateniente\n</Spanish Translation>\n<Ukrainian Translation>\n[name]:Пан\n</Ukrainian Translation>\n<Korean Translation>\n[name]:영주\n</Korean Translation>",
+    "params": [
+      220,
+      0,
+      60,
+      18,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 8,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bohdan 4",
+    "dropItems": [
+      {
+        "kind": 3,
+        "dataId": 7,
+        "denominator": 10
+      },
+      {
+        "kind": 3,
+        "dataId": 6,
+        "denominator": 10
+      },
+      {
+        "kind": 3,
+        "dataId": 5,
+        "denominator": 10
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 1
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 30,
+    "name": "Obrnenec",
+    "note": "<English Translation>\n[name]:Bodyguard\n</English Translation>\n<Russian Translation>\n[name]:Защитник\n</Russian Translation>\n<Polish Translation>\n[name]:Wykidajło\n</Polish Translation>\n<Japanese Translation>\n[name]:用心棒\n</Japanese Translation>\n<Spanish Translation>\n[name]:Salvaguardia\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Guarda-costas\n</BR-PT Translation>\n<German Translation>\n[name]:Leibwächter\n</German Translation>\n<Ukrainian Translation>\n[name]:Латник\n</Ukrainian Translation>\n<Korean Translation>\n[name]:호위병\n</Korean Translation>",
+    "params": [
+      80,
+      0,
+      45,
+      22,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 9,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bohdan 2",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 2
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 4,
+        "denominator": 4
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 20,
+    "name": "Telesná stráž",
+    "note": "<English Translation>\n[name]:Bodyguard\n</English Translation>\n<Russian Translation>\n[name]:Телохранитель\n</Russian Translation>\n<Polish Translation>\n[name]:Wykidajło\n</Polish Translation>\n<Japanese Translation>\n[name]:用心棒\n</Japanese Translation>\n<Spanish Translation>\n[name]:Salvaguardia\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Guarda-costas\n</BR-PT Translation>\n<German Translation>\n[name]:Leibwächter\n</German Translation>\n<Ukrainian Translation>\n[name]:Охоронник\n</Ukrainian Translation>\n<Korean Translation>\n[name]:호위병\n</Korean Translation>",
+    "params": [
+      80,
+      0,
+      40,
+      12,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 10,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 11
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bohdan 1",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 3
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 3
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 15,
+    "name": "Zbrojár",
+    "note": "<English Translation>\n[name]:Armorer\n</English Translation>\n<Russian Translation>\n[name]:Оружейник\n</Russian Translation>\n<Polish Translation>\n[name]:Płatnerz\n</Polish Translation>\n<Japanese Translation>\n[name]:武器師\n</Japanese Translation>\n<Spanish Translation>\n[name]:Armero\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Armeiro\n</BR-PT Translation>\n<German Translation>\n[name]:Rüstschmied\n</German Translation>\n<Ukrainian Translation>\n[name]:Зброяр\n</Ukrainian Translation>\n<Korean Translation>\n[name]:무구장이\n</Korean Translation>",
+    "params": [
+      85,
+      0,
+      38,
+      8,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 11,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bandit 1",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 5
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 20,
+    "name": "Husita",
+    "note": "<English Translation>\n[name]:Hussite\n</English Translation>\n<Russian Translation>\n[name]:Гусит\n</Russian Translation>\n<Polish Translation>\n[name]:Husyta\n</Polish Translation>\n<Japanese Translation>\n[name]:フス派\n</Japanese Translation>\n<Spanish Translation>\n[name]:Husita\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Hussita\n</BR-PT Translation>\n<German Translation>\n[name]:Hussit\n</German Translation>\n<Ukrainian Translation>\n[name]:Гусит\n</Ukrainian Translation>\n<Korean Translation>\n[name]:후스파\n</Korean Translation>",
+    "params": [
+      50,
+      0,
+      30,
+      6,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 12,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 14
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bandit 2",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 3
+      },
+      {
+        "kind": 3,
+        "dataId": 3,
+        "denominator": 5
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 15,
+    "name": "Husita Strelec",
+    "note": "<English Translation>\n[name]:Hussite arquebusier\n</English Translation>\n<Russian Translation>\n[name]:Гусит-стрелок\n</Russian Translation>\n<Polish Translation>\n[name]:Husycki arkebuzer\n</Polish Translation>\n<Japanese Translation>\n[name]:Hussite arquebusier\n</Japanese Translation>\n<Spanish Translation>\n[name]:Arcabucero husita\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Hussita arqueiro\n</BR-PT Translation>\n<German Translation>\n[name]:Hussiten Arkebusier\n</German Translation>\n<Ukrainian Translation>\n[name]:Гусит стрілець\n</Ukrainian Translation>\n<Korean Translation>\n[name]:후스파 화승총병\n</Korean Translation>",
+    "params": [
+      42,
+      0,
+      50,
+      3,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 13,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bandit 3",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 1
+      },
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 2
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 30,
+    "name": "Husita Raubier",
+    "note": "<English Translation>\n[name]:Hussite pillager\n</English Translation>\n<Russian Translation>\n[name]:Гусит-разбойник\n</Russian Translation>\n<Polish Translation>\n[name]:Husycki najeźdzca\n</Polish Translation>\n<Japanese Translation>\n[name]:フス派の略奪者\n</Japanese Translation>\n<Spanish Translation>\n[name]:Saqueador husita\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Hussita saqueador\n</BR-PT Translation>\n<German Translation>\n[name]:Hussitenräuber\n</German Translation>\n<Ukrainian Translation>\n[name]:Гусит розбійник\n</Ukrainian Translation>\n<Korean Translation>\n[name]:후스파 노략꾼\n</Korean Translation>",
+    "params": [
+      140,
+      0,
+      40,
+      16,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 14,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bandit 4",
+    "dropItems": [
+      {
+        "kind": 3,
+        "dataId": 6,
+        "denominator": 2
+      },
+      {
+        "kind": 1,
+        "dataId": 19,
+        "denominator": 4
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 40,
+    "name": "Husita Veliteľ",
+    "note": "<English Translation>\n[name]:Hussite captain\n</English Translation>\n<Russian Translation>\n[name]:Гуситский командир\n</Russian Translation>\n<Polish Translation>\n[name]:Husycki kapitan\n</Polish Translation>\n<Japanese Translation>\n[name]:フス派の大佐\n</Japanese Translation>\n<Spanish Translation>\n[name]:Capitán husita\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Hussita capitão\n</BR-PT Translation>\n<German Translation>\n[name]:Hussiten Kapitan\n</German Translation>\n<Ukrainian Translation>\n[name]:Гусит воєвода\n</Ukrainian Translation>\n<Korean Translation>\n[name]:후스파 대장\n</Korean Translation>",
+    "params": [
+      80,
+      0,
+      55,
+      12,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 15,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 20
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 20
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "bandit 5",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 3
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Podliak",
+    "note": "<English Translation>\n[name]:Fiend\n</English Translation>\n<Russian Translation>\n[name]:Подлец\n</Russian Translation>\n<Polish Translation>\n[name]:Rzezimieszek\n</Polish Translation>\n<Japanese Translation>\n[name]:化け物\n</Japanese Translation>\n<Spanish Translation>\n[name]:Engendro\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Demônio\n</BR-PT Translation>\n<German Translation>\n[name]:Schurke\n</German Translation>\n<Ukrainian Translation>\n[name]:Падло\n</Ukrainian Translation>\n<Korean Translation>\n[name]:악귀\n</Korean Translation>",
+    "params": [
+      85,
+      0,
+      45,
+      9,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 16,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 11
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 1",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 4,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 5
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 15,
+    "name": "Kultista",
+    "note": "<English Translation>\n[name]:Cultist\n</English Translation>\n<Russian Translation>\n[name]:Культист\n</Russian Translation>\n<Polish Translation>\n[name]:Kultysta\n</Polish Translation>\n<Japanese Translation>\n[name]:カルト信者\n</Japanese Translation>\n<Spanish Translation>\n[name]:Cultista\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cultista\n</BR-PT Translation>\n<German Translation>\n[name]:Kultist\n</German Translation>\n<Ukrainian Translation>\n[name]:Сектант\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사교도\n</Korean Translation>",
+    "params": [
+      50,
+      0,
+      34,
+      7,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 17,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 2",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 5
+      },
+      {
+        "kind": 3,
+        "dataId": 6,
+        "denominator": 12
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 30,
+    "name": "Kultista Rytier",
+    "note": "<English Translation>\n[name]:Cultist knight\n</English Translation>\n<Russian Translation>\n[name]:Культист-рыцарь\n</Russian Translation>\n<Polish Translation>\n[name]:Kultysta rycerz\n</Polish Translation>\n<Japanese Translation>\n[name]:カルトの騎士\n</Japanese Translation>\n<Spanish Translation>\n[name]:Caballero cultista\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cultista cavaleiro\n</BR-PT Translation>\n<German Translation>\n[name]:Kultistischer Ritter\n</German Translation>\n<Ukrainian Translation>\n[name]:Сектант рицар\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사교도 기사\n</Korean Translation>",
+    "params": [
+      100,
+      0,
+      55,
+      25,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 18,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 33
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 33
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 3",
+    "dropItems": [
+      {
+        "kind": 3,
+        "dataId": 7,
+        "denominator": 12
+      },
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 5
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Kultista Hromotĺk",
+    "note": "<English Translation>\n[name]:Cultist man-at-arms\n</English Translation>\n<Russian Translation>\n[name]:Культист-латник\n</Russian Translation>\n<Polish Translation>\n[name]:Kultysta zbrojny\n</Polish Translation>\n<Japanese Translation>\n[name]:カルトの戦士\n</Japanese Translation>\n<Spanish Translation>\n[name]:Hombre de armas cultista\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cultista homem de armas\n</BR-PT Translation>\n<German Translation>\n[name]:Kultistischer Waffenknecht\n</German Translation>\n<Ukrainian Translation>\n[name]:Сектант нищитель\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사교도 무장병\n</Korean Translation>",
+    "params": [
+      90,
+      0,
+      40,
+      12,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 19,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 4",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 5
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Kultista Ozembuch",
+    "note": "<English Translation>\n[name]:Cultist mercenary\n</English Translation>\n<Russian Translation>\n[name]:Культист-безумец\n</Russian Translation>\n<Polish Translation>\n[name]:Kultysta najemnik\n</Polish Translation>\n<Japanese Translation>\n[name]:カルトの傭兵\n</Japanese Translation>\n<Spanish Translation>\n[name]:Mercenario cultista\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cultista mercenário\n</BR-PT Translation>\n<German Translation>\n[name]:Kultistensöldner\n</German Translation>\n<Ukrainian Translation>\n[name]:Сектант дурбило\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사교도 용병\n</Korean Translation>",
+    "params": [
+      120,
+      0,
+      48,
+      13,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 20,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 6",
+    "dropItems": [
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 12
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 2
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 30,
+    "name": "Démon buľva",
+    "note": "<English Translation>\n[name]:Eyeball demon\n</English Translation>\n<Russian Translation>\n[name]:Демонический глаз\n</Russian Translation>\n<Polish Translation>\n[name]:Demoniczny łypacz\n</Polish Translation>\n<Japanese Translation>\n[name]:目玉悪魔\n</Japanese Translation>\n<Spanish Translation>\n[name]:Demonio contemplador\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Demônio ocular\n</BR-PT Translation>\n<German Translation>\n[name]:Augapfeldämon\n</German Translation>\n<Ukrainian Translation>\n[name]:Демон ока\n</Ukrainian Translation>\n<Korean Translation>\n[name]:눈알 마귀\n</Korean Translation>",
+    "params": [
+      110,
+      0,
+      50,
+      8,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 21,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 29
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okozub 5",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 4,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 12
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 5
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      }
+    ],
+    "gold": 40,
+    "name": "Netvor Priepaste",
+    "note": "<English Translation>\n[name]:Beast of the depths\n</English Translation>\n<Russian Translation>\n[name]:Глубинный монстр\n</Russian Translation>\n<Polish Translation>\n[name]:Bestia z głębin\n</Polish Translation>\n<Japanese Translation>\n[name]:地底の化け物\n</Japanese Translation>\n<Spanish Translation>\n[name]:Bestia de las profundidades\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Besta das profundezas\n</BR-PT Translation>\n<German Translation>\n[name]:Biest aus dem Abgrund\n</German Translation>\n<Ukrainian Translation>\n[name]:Почвара безодні\n</Ukrainian Translation>\n<Korean Translation>\n[name]:심연의 짐승\n</Korean Translation>",
+    "params": [
+      150,
+      0,
+      46,
+      14,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 22,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 11
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okozub 1",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 5,
+    "name": "Buľva",
+    "note": "<English Translation>\n[name]:Eyeball\n</English Translation>\n<Russian Translation>\n[name]:Глаз\n</Russian Translation>\n<Polish Translation>\n[name]:Łypacz\n</Polish Translation>\n<Japanese Translation>\n[name]:目玉\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ojo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ocular\n</BR-PT Translation>\n<German Translation>\n[name]:Augapfel\n</German Translation>\n<Ukrainian Translation>\n[name]:Око\n</Ukrainian Translation>\n<Korean Translation>\n[name]:눈알\n</Korean Translation>",
+    "params": [
+      50,
+      0,
+      56,
+      5,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 23,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 11
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okozub 2",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 10,
+    "name": "Buľva",
+    "note": "<English Translation>\n[name]:Eyeball\n</English Translation>\n<Russian Translation>\n[name]:Глаз\n</Russian Translation>\n<Polish Translation>\n[name]:Łypacz\n</Polish Translation>\n<Japanese Translation>\n[name]:目玉\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ojo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ocular\n</BR-PT Translation>\n<German Translation>\n[name]:Augapfel\n</German Translation>\n<Ukrainian Translation>\n[name]:Око\n</Ukrainian Translation>\n<Korean Translation>\n[name]:눈알\n</Korean Translation>",
+    "params": [
+      40,
+      0,
+      58,
+      5,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 24,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 27
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 27
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 5",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 4,
+        "denominator": 5
+      },
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 5
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 14,
+        "dataId": 5,
+        "value": 1
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      }
+    ],
+    "gold": 30,
+    "name": "Škodlivka",
+    "note": "<English Translation>\n[name]:Loathsome entity\n</English Translation>\n<Russian Translation>\n[name]:Обращённый\n</Russian Translation>\n<Polish Translation>\n[name]:Odrażająca mara\n</Polish Translation>\n<Japanese Translation>\n[name]:呪わしい生き物\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ente repugnante\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Entidade repugnante\n</BR-PT Translation>\n<German Translation>\n[name]:Abscheulichkeit\n</German Translation>\n<Ukrainian Translation>\n[name]:Шкідник\n</Ukrainian Translation>\n<Korean Translation>\n[name]:혐오스러운 존재\n</Korean Translation>",
+    "params": [
+      150,
+      0,
+      52,
+      6,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 25,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 34
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okozub 6",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 21,
+        "denominator": 1
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 1
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 60,
+    "name": "Posol oka",
+    "note": "<English Translation>\n[name]:Messenger of the Eye\n</English Translation>\n<Russian Translation>\n[name]:Вестник глаз\n</Russian Translation>\n<Polish Translation>\n[name]:Wysłannik oka\n</Polish Translation>\n<Japanese Translation>\n[name]:目玉の伝令者\n</Japanese Translation>\n<Spanish Translation>\n[name]:Mensajero del ojo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Mensageiro do Olho\n</BR-PT Translation>\n<German Translation>\n[name]:Botschafter des Auges\n</German Translation>\n<Ukrainian Translation>\n[name]:Посланець ока\n</Ukrainian Translation>\n<Korean Translation>\n[name]:눈의 전령\n</Korean Translation>",
+    "params": [
+      320,
+      0,
+      86,
+      8,
+      10,
+      10,
+      100,
+      10
+    ]
+  },
+  {
+    "id": 26,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 29
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 27
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 29
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 27
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okuzub 4",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 4
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 40,
+    "name": "Zubadlo",
+    "note": "<English Translation>\n[name]:Wretched creature\n</English Translation>\n<Russian Translation>\n[name]:Зубадло\n</Russian Translation>\n<Polish Translation>\n[name]:Koszmarna kreatura\n</Polish Translation>\n<Japanese Translation>\n[name]:惨めな生き物\n</Japanese Translation>\n<Spanish Translation>\n[name]:Criatura desdichada\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Criatura miserável\n</BR-PT Translation>\n<German Translation>\n[name]:Hassenswerte Kreatur\n</German Translation>\n<Ukrainian Translation>\n[name]:Зубисько\n</Ukrainian Translation>\n<Korean Translation>\n[name]:비참한 피조물\n</Korean Translation>",
+    "params": [
+      170,
+      0,
+      50,
+      11,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 27,
+    "actions": [],
+    "battlerHue": 0,
+    "battlerName": "kultista 1",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 22,
+        "denominator": 5
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 5
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 5
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 5,
+    "name": "Vecheť",
+    "note": "<English Translation>\n[name]:Dick\n</English Translation>\n<Russian Translation>\n[name]:Залупий\n</Russian Translation>\n<Polish Translation>\n[name]:Wrzód\n</Polish Translation>\n<Japanese Translation>\n[name]:リチャード\n</Japanese Translation>\n<Spanish Translation>\n[name]:Nardo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Tico\n</BR-PT Translation>\n<German Translation>\n[name]:Aya\n</German Translation>\n<Ukrainian Translation>\n[name]:Цюцюрка\n</Ukrainian Translation>\n<Korean Translation>\n[name]:짚단이\n</Korean Translation>",
+    "params": [
+      4000,
+      0,
+      1,
+      4,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 28,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 15
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista janci",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 1
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Psota",
+    "note": "<English Translation>\n[name]:Brute\n</English Translation>\n<Russian Translation>\n[name]:Тварь\n</Russian Translation>\n<Polish Translation>\n[name]:Okrutnik\n</Polish Translation>\n<Japanese Translation>\n[name]:野蛮人\n</Japanese Translation>\n<Spanish Translation>\n[name]:Zafio\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Bruto\n</BR-PT Translation>\n<German Translation>\n[name]:Raufbold\n</German Translation>\n<Ukrainian Translation>\n[name]:Бідаха\n</Ukrainian Translation>\n<Korean Translation>\n[name]:짐승 같은 놈\n</Korean Translation>",
+    "params": [
+      100,
+      0,
+      33,
+      5,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 29,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 1,
+        "skillId": 19
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 4,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      },
+      {
+        "conditionParam1": 4,
+        "conditionParam2": 1,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "lesny duch",
+    "dropItems": [
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 1
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 1
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 1
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "Lesný duch",
+    "note": "<English Translation>\n[name]:Forest demon\n</English Translation>\n<Russian Translation>\n[name]:Лесной дух\n</Russian Translation>\n<Polish Translation>\n[name]:Demon leśny\n</Polish Translation>\n<Japanese Translation>\n[name]:森の悪魔\n</Japanese Translation>\n<Spanish Translation>\n[name]:Demonio de los bosques\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Demônio da floresta\n</BR-PT Translation>\n<German Translation>\n[name]:Waldgeist\n</German Translation>\n<Ukrainian Translation>\n[name]:Лісна примара\n</Ukrainian Translation>\n<Korean Translation>\n[name]:숲의 마귀\n</Korean Translation>",
+    "params": [
+      5,
+      100,
+      70,
+      1,
+      1,
+      1,
+      100,
+      1
+    ]
+  },
+  {
+    "id": 30,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "parkanica",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 2
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "kind": 1,
+        "dataId": 14,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.02
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Zlodejka",
+    "note": "<English Translation>\n[name]:Rogue\n</English Translation>\n<Russian Translation>\n[name]:Ворюга\n</Russian Translation>\n<Polish Translation>\n[name]:Szelma\n</Polish Translation>\n<Japanese Translation>\n[name]:流浪人\n</Japanese Translation>\n<Spanish Translation>\n[name]:Pícara\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ladino\n</BR-PT Translation>\n<German Translation>\n[name]:Krimineller\n</German Translation>\n<Ukrainian Translation>\n[name]:Злодійка\n</Ukrainian Translation>\n<Korean Translation>\n[name]:도적\n</Korean Translation>",
+    "params": [
+      100,
+      0,
+      34,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 31,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 20
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 20
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "parkan2",
+    "dropItems": [
+      {
+        "kind": 3,
+        "dataId": 11,
+        "denominator": 3
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 8
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Kaukliar",
+    "note": "<English Translation>\n[name]:Rascal\n</English Translation>\n<Russian Translation>\n[name]:Утырок\n</Russian Translation>\n<Polish Translation>\n[name]:Łachudra\n</Polish Translation>\n<Japanese Translation>\n[name]:野郎\n</Japanese Translation>\n<Spanish Translation>\n[name]:Vándalo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Patife\n</BR-PT Translation>\n<German Translation>\n[name]:Rabauke\n</German Translation>\n<Ukrainian Translation>\n[name]:Химерник\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사기꾼\n</Korean Translation>",
+    "params": [
+      95,
+      0,
+      38,
+      8,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 32,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 10
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "parkan",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 21,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 1,
+        "denominator": 4
+      },
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 8
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Beťár",
+    "note": "<English Translation>\n[name]:Scoundrel\n</English Translation>\n<Russian Translation>\n[name]:Пройдоха\n</Russian Translation>\n<Polish Translation>\n[name]:Łajdak\n</Polish Translation>\n<Japanese Translation>\n[name]:悪党\n</Japanese Translation>\n<Spanish Translation>\n[name]:Alimaña\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Canalha\n</BR-PT Translation>\n<German Translation>\n[name]:Landstreicher\n</German Translation>\n<Ukrainian Translation>\n[name]:Скализуб\n</Ukrainian Translation>\n<Korean Translation>\n[name]:무뢰배\n</Korean Translation>",
+    "params": [
+      100,
+      0,
+      30,
+      2,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 33,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 30
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 7",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 19,
+        "denominator": 3
+      },
+      {
+        "kind": 1,
+        "dataId": 3,
+        "denominator": 3
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 25,
+    "name": "Zaklínač",
+    "note": "<English Translation>\n[name]:Invoker\n</English Translation>\n<Russian Translation>\n[name]:Заклинатель\n</Russian Translation>\n<Polish Translation>\n[name]:Zaklinacz\n</Polish Translation>\n<Japanese Translation>\n[name]:信仰者\n</Japanese Translation>\n<Spanish Translation>\n[name]:Invocante\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Invocador\n</BR-PT Translation>\n<German Translation>\n[name]:Beschwörer\n</German Translation>\n<Ukrainian Translation>\n[name]:Заклинач\n</Ukrainian Translation>\n<Korean Translation>\n[name]:주술사\n</Korean Translation>",
+    "params": [
+      85,
+      0,
+      10,
+      6,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 34,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 16
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 31
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "Marek",
+    "dropItems": [
+      {
+        "kind": 1,
+        "dataId": 9,
+        "denominator": 1
+      },
+      {
+        "kind": 2,
+        "dataId": 4,
+        "denominator": 1
+      },
+      {
+        "kind": 1,
+        "dataId": 2,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      }
+    ],
+    "gold": 0,
+    "name": "Marek",
+    "note": "<English Translation>\n[name]:Marek\n</English Translation>\n<Russian Translation>\n[name]:Марек\n</Russian Translation>\n<Polish Translation>\n[name]:Marek\n</Polish Translation>\n<Japanese Translation>\n[name]:マレク\n</Japanese Translation>\n<Spanish Translation>\n[name]:Marek\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Marek\n</BR-PT Translation>\n<German Translation>\n[name]:Marek\n</German Translation>\n<Ukrainian Translation>\n[name]:Марек\n</Ukrainian Translation>\n<Korean Translation>\n[name]:마레크\n</Korean Translation>",
+    "params": [
+      50000,
+      0,
+      40,
+      18,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 35,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 13
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 2,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 3
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "okozub 7",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 40,
+    "name": "Šviňa",
+    "note": "<English Translation>\n[name]:Qahwah spawn\n</English Translation>\n<Russian Translation>\n[name]:Свин\n</Russian Translation>\n<Polish Translation>\n[name]:Qahwowy pomiot\n</Polish Translation>\n<Japanese Translation>\n[name]:カフワのスポーン\n</Japanese Translation>\n<Spanish Translation>\n[name]:Engendro de Qahwah\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cria do qahwah\n</BR-PT Translation>\n<German Translation>\n[name]:Quahwah Brut\n</German Translation>\n<Ukrainian Translation>\n[name]:Нечестивець\n</Ukrainian Translation>\n<Korean Translation>\n[name]:카흐와 괴물\n</Korean Translation>",
+    "params": [
+      200,
+      0,
+      60,
+      4,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 36,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 35
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 7
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 30
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 14
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 5,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 19
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 5,
+        "conditionType": 1,
+        "rating": 7,
+        "skillId": 7
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 5,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 30
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 5,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 14
+      },
+      {
+        "conditionParam1": 4,
+        "conditionParam2": 5,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "marek maximalny",
+    "dropItems": [
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 1
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 1
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 1
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 1.1
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      },
+      {
+        "code": 14,
+        "dataId": 7,
+        "value": 1
+      }
+    ],
+    "gold": 1,
+    "name": "Inkarnát Angra Mainyu",
+    "note": "<English Translation>\n[name]:Angra Mainyu Incarnate\n</English Translation>\n<Russian Translation>\n[name]:Воплощение Анхра-Майнью\n</Russian Translation>\n<Polish Translation>\n[name]:Wcielenie Angra Mainyu\n</Polish Translation>\n<Japanese Translation>\n[name]:アングラマイニュの化身\n</Japanese Translation>\n<Spanish Translation>\n[name]:Encarnación de Angra Mainyu\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Angra Mainyu Encarnado\n</BR-PT Translation>\n<German Translation>\n[name]:Angra Mainyu Inkarnation\n</German Translation>\n<Ukrainian Translation>\n[name]:Втілення Анхра-Майнью\n</Ukrainian Translation>\n<Korean Translation>\n[name]:앙그라 마이뉴의 화신\n</Korean Translation>",
+    "params": [
+      1111,
+      100,
+      90,
+      14,
+      10,
+      50,
+      100,
+      10
+    ]
+  },
+  {
+    "id": 37,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 29
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 27
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 0,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      },
+      {
+        "conditionParam1": 1,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 29
+      },
+      {
+        "conditionParam1": 2,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 27
+      },
+      {
+        "conditionParam1": 3,
+        "conditionParam2": 3,
+        "conditionType": 1,
+        "rating": 5,
+        "skillId": 15
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "kultista 1",
+    "dropItems": [
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 4
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 4
+      },
+      {
+        "kind": 0,
+        "dataId": 0,
+        "denominator": 4
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "Nestvora",
+    "note": "<English Translation>\n[name]:Wretched creature\n</English Translation>\n<Russian Translation>\n[name]:Чудовище\n</Russian Translation>\n<Polish Translation>\n[name]:Koszmarna kreatura\n</Polish Translation>\n<Japanese Translation>\n[name]:惨めな生き物\n</Japanese Translation>\n<Spanish Translation>\n[name]:Criatura desdichada\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Criatura miserável\n</BR-PT Translation>\n<German Translation>\n[name]:Hassenswerte Kreatur\n</German Translation>\n<Ukrainian Translation>\n[name]:Нелюд\n</Ukrainian Translation>\n<Korean Translation>\n[name]:비참한 피조물\n</Korean Translation>",
+    "params": [
+      180,
+      0,
+      65,
+      13,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 38,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 1
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "",
+    "note": "",
+    "params": [
+      100,
+      0,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 39,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 1
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "",
+    "note": "",
+    "params": [
+      100,
+      0,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "id": 40,
+    "actions": [
+      {
+        "conditionParam1": 0,
+        "conditionParam2": 0,
+        "conditionType": 0,
+        "rating": 5,
+        "skillId": 1
+      }
+    ],
+    "battlerHue": 0,
+    "battlerName": "",
+    "dropItems": [
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      },
+      {
+        "dataId": 1,
+        "denominator": 1,
+        "kind": 0
+      }
+    ],
+    "exp": 0,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.95
+      },
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0.05
+      },
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      }
+    ],
+    "gold": 0,
+    "name": "",
+    "note": "",
+    "params": [
+      100,
+      0,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  }
+]

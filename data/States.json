@@ -1,0 +1,317 @@
+[
+  null,
+  {
+    "id": 1,
+    "autoRemovalTiming": 0,
+    "chanceByDamage": 100,
+    "iconIndex": 1,
+    "maxTurns": 1,
+    "message1": " zahynul.",
+    "message2": " už neuzrie svetlo sveta.",
+    "message3": "",
+    "message4": " revives!",
+    "minTurns": 1,
+    "motion": 3,
+    "name": "Knockout",
+    "note": "State #1 will be automatically added when\nHP reaches 0.\n<Japanese Translation>\n[name]:気絶\n</Japanese Translation>\n<Spanish Translation>\n[name]:Derribo\n</Spanish Translation>\n<Ukrainian Translation>\n[name]:Непритомний\n[message1]: загинув.\n[message2]: більше не взрить світла світу.\n[message4]: ожив!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:전투 불능\n[message1]:은(는) 쓰러졌다.\n[message2]:은(는) 다시는 빛을 보지 못하리라.\n[message4]:이(가) 되살아났다!\n</Korean Translation>",
+    "overlay": 0,
+    "priority": 100,
+    "releaseByDamage": false,
+    "removeAtBattleEnd": false,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 4,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 23,
+        "dataId": 9,
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "autoRemovalTiming": 2,
+    "chanceByDamage": 100,
+    "description": "",
+    "iconIndex": 81,
+    "maxTurns": 2,
+    "message1": "",
+    "message2": "",
+    "message3": "",
+    "message4": "",
+    "minTurns": 2,
+    "motion": 0,
+    "name": "Obrana",
+    "note": "<English Translation>\n[name]:Guard\n</English Translation>\n<Russian Translation>\n[name]:Защита\n</Russian Translation>\n<Polish Translation>\n[name]:Obrona\n</Polish Translation>\n<Japanese Translation>\n[name]:守る\n</Japanese Translation>\n<Spanish Translation>\n[name]:Guardia\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Defesa\n</BR-PT Translation>\n<German Translation>\n[name]:Verteidigt\n</German Translation>\n<Ukrainian Translation>\n[name]:Захист\n</Ukrainian Translation>\n<Korean Translation>\n[name]:방어\n</Korean Translation>",
+    "overlay": 0,
+    "priority": 0,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": true,
+    "removeByWalking": false,
+    "restriction": 0,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 62,
+        "dataId": 1,
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "autoRemovalTiming": 1,
+    "chanceByDamage": 100,
+    "iconIndex": 12,
+    "maxTurns": 3,
+    "message1": " krváca!",
+    "message2": " krváca!",
+    "message3": "",
+    "message4": " už nekrváca!",
+    "minTurns": 3,
+    "motion": 0,
+    "overlay": 0,
+    "name": "Oheň",
+    "note": "<English Translation>\n[name]:Fire\n</English Translation>\n<Russian Translation>\n[name]:Горение\n</Russian Translation>\n<Polish Translation>\n[name]:Ogień\n</Polish Translation>\n<Japanese Translation>\n[name]:ファイアー！ \n</Japanese Translation>\n<Spanish Translation>\n[name]:Fuego\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Fogo\n</BR-PT Translation>\n<German Translation>\n[name]:Brennend\n</German Translation>\n<Ukrainian Translation>\n[name]:Вогонь\n[message1]: горить!\n[message2]: палає!\n[message4]: більше не палає!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:화염\n[message1]:이(가) 피를 흘린다!\n[message2]:이(가) 피를 흘린다!\n[message4]:의 출혈이 멎었다!\n</Korean Translation>",
+    "priority": 50,
+    "releaseByDamage": false,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 0,
+    "stepsToRemove": 1,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 7,
+        "value": -0.1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "autoRemovalTiming": 1,
+    "chanceByDamage": 100,
+    "iconIndex": 11,
+    "maxTurns": 3,
+    "message1": " krváca!",
+    "message2": " krváca!",
+    "message3": "",
+    "message4": " už nekrváca!",
+    "minTurns": 3,
+    "motion": 0,
+    "overlay": 0,
+    "name": "Strata krvy",
+    "note": "<English Translation>\n[name]:Loss of blood\n</English Translation>\n<Russian Translation>\n[name]:Кровотечение\n</Russian Translation>\n<Polish Translation>\n[name]:Krwawienie\n</Polish Translation>\n<Japanese Translation>\n[name]:出血\n</Japanese Translation>\n<Spanish Translation>\n[name]:Sangrado\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Hemorragia\n</BR-PT Translation>\n<German Translation>\n[name]:Blutverlust\n</German Translation>\n<Ukrainian Translation>\n[name]:Кровотеча\n[message1]: кровоточить!\n[message2]: стікає кров’ю!\n[message4]: більше не кровоточить!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:출혈\n[message1]:이(가) 피를 흘린다!\n[message2]:이(가) 피를 흘린다!\n[message4]:의 출혈이 멎었다!\n</Korean Translation>",
+    "priority": 50,
+    "releaseByDamage": false,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 0,
+    "stepsToRemove": 1,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 7,
+        "value": -0.08
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "autoRemovalTiming": 1,
+    "chanceByDamage": 100,
+    "iconIndex": 10,
+    "maxTurns": 5,
+    "message1": " is blinded!",
+    "message2": " is blinded!",
+    "message3": "",
+    "message4": " is no longer blinded!",
+    "minTurns": 3,
+    "motion": 1,
+    "name": "Slepota",
+    "note": "<English Translation>\n[name]:Blinded\n</English Translation>\n<Russian Translation>\n[name]:Слепота\n</Russian Translation>\n<Polish Translation>\n[name]:Ślepota\n</Polish Translation>\n<Japanese Translation>\n[name]:盲目\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ceguera\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cegueira\n</BR-PT Translation>\n<German Translation>\n[name]:Erblindet\n</German Translation>\n<Ukrainian Translation>\n[name]:Сліпота\n[message1]: осліплений!\n[message2]: тепер ніц не бачить!\n[message4]: більше не є осліплений!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:실명\n[message1]:의 눈이 멀었다!\n[message2]:의 눈이 멀었다!\n[message4]:의 눈이 다시 보인다!\n</Korean Translation>",
+    "overlay": 2,
+    "priority": 60,
+    "releaseByDamage": false,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 0,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": -0.5
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "autoRemovalTiming": 2,
+    "chanceByDamage": 100,
+    "iconIndex": 60,
+    "maxTurns": 1,
+    "message1": " is silenced!",
+    "message2": " is silenced!",
+    "message3": "",
+    "message4": " is no longer silenced!",
+    "minTurns": 1,
+    "motion": 0,
+    "name": "Výzva",
+    "note": "<Physical Taunt>\n<English Translation>\n[name]:Taunt\n</English Translation>\n<Russian Translation>\n[name]:Насмешка\n</Russian Translation>\n<Polish Translation>\n[name]:Kpina\n</Polish Translation>\n<Japanese Translation>\n[name]:挑発\n</Japanese Translation>\n<Spanish Translation>\n[name]:Desafío\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Provocação\n</BR-PT Translation>\n<German Translation>\n[name]:Verhöhnt\n</German Translation>\n<Ukrainian Translation>\n[name]:Виклик\n[message1]: проковтнув язика!\n[message2]: онімів!\n[message4]: більше не німий!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:도발\n[message1]:은(는) 입을 다물었다!\n[message2]:은(는) 입을 다물었다!\n[message4]:은(는) 다시 말할 수 있다!\n</Korean Translation>",
+    "overlay": 0,
+    "priority": 99,
+    "releaseByDamage": false,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 0,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 42,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.2
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "autoRemovalTiming": 2,
+    "chanceByDamage": 100,
+    "iconIndex": 22,
+    "maxTurns": 3,
+    "message1": " je omráčený",
+    "message2": " je omráčený",
+    "message3": " je omráčený",
+    "message4": " sa pozviechal",
+    "minTurns": 3,
+    "motion": 0,
+    "name": "Strach",
+    "note": "<English Translation>\n[name]:Fear\n</English Translation>\n<Russian Translation>\n[name]:Страх\n</Russian Translation>\n<Polish Translation>\n[name]:Strach\n</Polish Translation>\n<Japanese Translation>\n[name]:恐怖\n</Japanese Translation>\n<Spanish Translation>\n[name]:Terror\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Medo\n</BR-PT Translation>\n<German Translation>\n[name]:Angst\n</German Translation>\n<Ukrainian Translation>\n[name]:Страх\n[message1]: наляканий!\n[message2]: переляканий!\n[message3]: настрашений!\n[message4]: більше не боїться!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:공포\n[message1]:은(는) 겁에 질렸다\n[message2]:은(는) 겁에 질렸다\n[message3]:은(는) 겁에 질려 있다\n[message4]:은(는) 정신을 차렸다\n</Korean Translation>",
+    "overlay": 7,
+    "priority": 90,
+    "releaseByDamage": true,
+    "removeAtBattleEnd": true,
+    "removeByDamage": true,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 4,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": -1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "autoRemovalTiming": 2,
+    "chanceByDamage": 100,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 7,
+        "value": 0.12
+      }
+    ],
+    "iconIndex": 18,
+    "maxTurns": 4,
+    "message1": "sa lieči!",
+    "message2": "sa lieči!",
+    "message3": "",
+    "message4": "sa doliečil!",
+    "minTurns": 4,
+    "motion": 0,
+    "name": "Liečivo",
+    "note": "<English Translation>\n[name]:Stunned\n</English Translation>\n<Russian Translation>\n[name]:Лечение\n</Russian Translation>\n<Polish Translation>\n[name]:Ogłuszenie\n</Polish Translation>\n<Japanese Translation>\n[name]:スタン\n</Japanese Translation>\n<Spanish Translation>\n[name]:Aturdimiento\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Atordoamento\n</BR-PT Translation>\n<German Translation>\n[name]:Verwirrt\n</German Translation>\n<Ukrainian Translation>\n[name]:Лікування\n[message1]: лікується!\n[message2]: лічиться!\n[message4]: долікувався!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:치료 중\n[message1]:은(는) 치료받고 있다!\n[message2]:은(는) 치료받고 있다!\n[message4]:의 치료가 끝났다!\n</Korean Translation>",
+    "overlay": 0,
+    "priority": 50,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 0,
+    "stepsToRemove": 100
+  },
+  {
+    "id": 9,
+    "autoRemovalTiming": 2,
+    "chanceByDamage": 100,
+    "iconIndex": 190,
+    "maxTurns": 2,
+    "message1": " je omráčený",
+    "message2": " je omráčený",
+    "message3": " je omráčený",
+    "message4": " sa pozviechal",
+    "minTurns": 2,
+    "motion": 0,
+    "name": "Nabíjanie",
+    "note": "<English Translation>\n[name]:Reloading\n</English Translation>\n<Russian Translation>\n[name]:Перезарядка\n</Russian Translation>\n<Polish Translation>\n[name]:Przeładowywanie\n</Polish Translation>\n<Japanese Translation>\n[name]:ロード中\n</Japanese Translation>\n<Spanish Translation>\n[name]:Recargando\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Recarregando\n</BR-PT Translation>\n<German Translation>\n[name]:Lädt nach\n</German Translation>\n<Ukrainian Translation>\n[name]:Перезаряджання\n[message1]: перезаряджається!\n[message2]: заряджає зброю!\n[message3]: готує зброю!\n[message4]: перезарядився!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:장전 중\n[message1]:은(는) 장전 중이다\n[message2]:은(는) 장전 중이다\n[message3]:은(는) 장전 중이다\n[message4]:은(는) 장전을 마쳤다\n</Korean Translation>",
+    "overlay": 7,
+    "priority": 90,
+    "releaseByDamage": true,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 4,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": -1
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "autoRemovalTiming": 2,
+    "chanceByDamage": 100,
+    "iconIndex": 22,
+    "maxTurns": 2,
+    "message1": " je omráčený",
+    "message2": " je omráčený",
+    "message3": " je omráčený",
+    "message4": " sa pozviechal",
+    "minTurns": 2,
+    "motion": 0,
+    "name": "Omráčenie",
+    "note": "<English Translation>\n[name]:Stunned\n</English Translation>\n<Russian Translation>\n[name]:Ошеломление\n</Russian Translation>\n<Polish Translation>\n[name]:Ogłuszenie\n</Polish Translation>\n<Japanese Translation>\n[name]:スタン\n</Japanese Translation>\n<Spanish Translation>\n[name]:Aturdimiento\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Atordoamento\n</BR-PT Translation>\n<German Translation>\n[name]:Verwirrt\n</German Translation>\n<Ukrainian Translation>\n[name]:Приголомшений\n[message1]: приголомшений!\n[message2]: вибитий з колії!\n[message3]: розгубився!\n[message4]: прийшов до тями!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:기절\n[message1]:은(는) 기절했다\n[message2]:은(는) 기절했다\n[message3]:은(는) 기절해 있다\n[message4]:은(는) 정신을 차렸다\n</Korean Translation>",
+    "overlay": 7,
+    "priority": 90,
+    "releaseByDamage": true,
+    "removeAtBattleEnd": true,
+    "removeByDamage": false,
+    "removeByRestriction": false,
+    "removeByWalking": false,
+    "restriction": 4,
+    "stepsToRemove": 100,
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": -1
+      }
+    ]
+  }
+]

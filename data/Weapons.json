@@ -1,0 +1,221 @@
+[
+  null,
+  {
+    "id": 1,
+    "animationId": 6,
+    "description": "Štandardný meč.",
+    "etypeId": 1,
+    "traits": [
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0
+      }
+    ],
+    "iconIndex": 97,
+    "name": "Meč",
+    "note": "<English Translation>\n[name]:Sword\n[description]:Basic arming sword.\n\n</English Translation>\n<Russian Translation>\n[name]:Меч\n[description]:Обычный меч.\n</Russian Translation>\n<Polish Translation>\n[name]:Miecz\n[description]:Standardowy miecz.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:剣\n[description]:ごく普通の剣。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Espada\n[description]:Espada de armar básica.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Espada\n[description]:Espada de armamento básico.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Schwert\n[description]:Normales Seitschwert.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Меч\n[description]:Стандартний меч.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:검\n[description]:평범한 장검.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 80,
+    "wtypeId": 2
+  },
+  {
+    "id": 2,
+    "animationId": 0,
+    "description": "Horí ohňnom spravodlivosti.\nSním vstúpime do nebeského kráľovstva.",
+    "etypeId": 1,
+    "traits": [
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.1
+      },
+      {
+        "code": 43,
+        "dataId": 32,
+        "value": 1
+      }
+    ],
+    "iconIndex": 107,
+    "name": "Svätý meč",
+    "note": "<English Translation>\n[name]:Holy sword\n[description]:Burns with righteous flames.\nWith it, we may enter the Kingdom of Heaven.\n</English Translation>\n<Russian Translation>\n[name]:Священный меч\n[description]:Горит огнём справедливости.\nНавевает мечты о небесном царстве.\n</Russian Translation>\n<Polish Translation>\n[name]:Święty miecz\n[description]:Żarzy się płomieniami sprawiedliwości.\nDzięki jego pomocy możemy wejść do Królestwa Niebieskiego.\n</Polish Translation>\n<Japanese Translation>\n[name]:聖剣\n[description]:この剣は聖なる正義の炎で燃えている。 \nもしかしたらこの剣で天国に行けるかも知れない。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Espada Santa\n[description]:Arde con llamas de rectitud.\nAsí entremos con ella en el reino de los cielos.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Espada sagrada\n[description]:Arde com as chamas da justiça.\nCom ela, podemos entrar no Reino dos Céus.\n</BR-PT Translation>\n<German Translation>\n[name]:Heiliges Schwert\n[description]:Brennt in rechtschaffener Glut.\nMit ihm, ist uns das Königreich des Himmels gewiss.\n</German Translation>\n<Ukrainian Translation>\n[name]:Святий меч\n[description]:Палає вогнем праведності.\nІз ним увійдемо в Царство Небесне.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:성검\n[description]:정의의 불꽃으로 타오른다.\n이 검과 함께라면 천국에 들 수 있으리라.\n</Korean Translation>",
+    "params": [
+      0,
+      2,
+      15,
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    "price": 0,
+    "wtypeId": 2
+  },
+  {
+    "id": 3,
+    "animationId": 0,
+    "description": "Možno použiť fintu ubodanie.",
+    "etypeId": 1,
+    "traits": [
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0
+      },
+      {
+        "code": 43,
+        "dataId": 21,
+        "value": 1
+      }
+    ],
+    "iconIndex": 119,
+    "name": "Dýka",
+    "note": "<English Translation>\n[name]:Dagger\n[description]:Can perform Stab.\n\n</English Translation>\n<Russian Translation>\n[name]:Кинжал\n[description]:Позволяет наносить кровоточащие раны.\n</Russian Translation>\n<Polish Translation>\n[name]:Sztylet\n[description]:Umożliwia wykonanie dźgnięcia.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:ダガー\n[description]:素早く敵を突き刺すことできる。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Daga\n[description]:Se usa para apuñalar.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Adaga\n[description]:Pode realizar a ação \"Apunhalar\".\n\n</BR-PT Translation>\n<German Translation>\n[name]:Dolch\n[description]:Kann einen Stich ausführen.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Кинджал\n[description]:Можна використати фінт «колючий удар».\n</Ukrainian Translation>\n<Korean Translation>\n[name]:단검\n[description]:찌르기를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      2,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 80,
+    "wtypeId": 2
+  },
+  {
+    "id": 4,
+    "animationId": 0,
+    "description": "Kto by sním sekol, duša by mu zhnila.",
+    "etypeId": 1,
+    "traits": [
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0
+      }
+    ],
+    "iconIndex": 12,
+    "name": "Prekliaty meč",
+    "note": "<English Translation>\n[name]:Cursed blade\n[description]:The soul of its wielder would rot.\nCannot be equipped.\n\n</English Translation>\n<Russian Translation>\n[name]:Проклятый меч\n[description]:Использовавший обрекает душу на вечные муки.\n</Russian Translation>\n<Polish Translation>\n[name]:Przeklęte ostrze\n[description]:Temu, kto go używa, dusza całkowicie przegnije.\nNie można wyposażyć.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:呪われた剣\n[description]:この剣の持ち主は魂が徐々に朽ちる。 \n装備できない。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Espada maldita\n[description]:Ahí se pudra el alma de quien la use.\nNo puede equiparse.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Lâmina amaldiçoada\n[description]:A alma de portador apodreceria.\nNão pode ser equipada.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Verfluchte Klinge\n[description]:Die Seele seines Trägers würde verfaulen.\nKann nicht ausgerüstet werden.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Проклятий меч\n[description]:Гнитиме душа того, хто буде ним вражений.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:저주받은 검\n[description]:쥔 자의 영혼이 썩어 버린다.\n장비할 수 없다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 0,
+    "wtypeId": 0
+  },
+  {
+    "id": 5,
+    "animationId": 0,
+    "description": "Možno použiť fintu drtina.\n",
+    "etypeId": 1,
+    "traits": [
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0
+      },
+      {
+        "code": 43,
+        "dataId": 12,
+        "value": 1
+      }
+    ],
+    "iconIndex": 108,
+    "name": "Budzogáň",
+    "note": "<English Translation>\n[name]:Mace\n[description]:Can perform Crushing Blow.\n\n</English Translation>\n<Russian Translation>\n[name]:Булава\n[description]:Позволяет наносить раздрабливающие удары.\n\n</Russian Translation>\n<Polish Translation>\n[name]:Buzdygan\n[description]:Umożliwia wykonanie Miażdżącego uderzenia\n\n</Polish Translation>\n<Japanese Translation>\n[name]:メイス\n[description]:粉砕攻撃ができるようになる。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Maza\n[description]:Se usa para golpes aplastantes.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Maça\n[description]:Pode realizar a ação \"Golpe Esmagador\".\n\n</BR-PT Translation>\n<German Translation>\n[name]:Morgenstern\n[description]:Kann einen Hammerschlag ausführen.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Булава\n[description]:Дає змогу використати фінт «дробильний удар».\n</Ukrainian Translation>\n<Korean Translation>\n[name]:철퇴\n[description]:분쇄 일격을 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price": 250,
+    "wtypeId": 3
+  },
+  {
+    "id": 6,
+    "animationId": 0,
+    "description": "Možno použiť fintu švih.",
+    "etypeId": 1,
+    "traits": [
+      {
+        "code": 31,
+        "dataId": 1,
+        "value": 0
+      },
+      {
+        "code": 22,
+        "dataId": 0,
+        "value": 0.02
+      },
+      {
+        "code": 43,
+        "dataId": 6,
+        "value": 1
+      }
+    ],
+    "iconIndex": 120,
+    "name": "Halapartňa",
+    "note": "<English Translation>\n[name]:Polearm\n[description]:Can perform Broad Swing.\n\n</English Translation>\n<Russian Translation>\n[name]:Алебарда\n[description]:Позволяет наносить размашистые удары.\n</Russian Translation>\n<Polish Translation>\n[name]:Broń drzewcowa\n[description]:Umożliwia wykonanie Zamaszystego cięcia.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:槍\n[description]:広範囲に攻撃を行うことができる。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Arma de asta\n[description]:Se usa para barridos.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Arma de haste\n[description]:Pode realizar a ação \"Golpe Amplo\".\n\n</BR-PT Translation>\n<German Translation>\n[name]:Stangenwaffe\n[description]:Kann einen weiten Streich ausführen.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Алебарда\n[description]:Дає змогу зробити фінт «замах».\n</Ukrainian Translation>\n<Korean Translation>\n[name]:미늘창\n[description]:베어 넘기기를 쓸 수 있다.\n</Korean Translation>",
+    "params": [
+      0,
+      0,
+      11,
+      3,
+      0,
+      0,
+      5,
+      0
+    ],
+    "price": 400,
+    "wtypeId": 2
+  }
+]

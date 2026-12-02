@@ -1,0 +1,1621 @@
+[
+  null,
+  {
+    "id": 1,
+    "animationId": 126,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1 - b.def * 1",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Nepriateľov mení na mŕtvoly.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 76,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Útok",
+    "note": "<English Translation>\n[name]:Attack\n[description]:Turns enemies into corpses.\n</English Translation>\n<Russian Translation>\n[name]:Атака\n[description]:Превращает врагов в мёртвых.\n</Russian Translation>\n<Polish Translation>\n[name]:Atak\n[description]:Zmienia przeciwników w zwłoki.\n[message1]:atak\n</Polish Translation>\n<Japanese Translation>\n[name]:攻撃\n[description]:続ければいずれ死ぬだろう。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Ataque\n[description]:Convierte enemigos en cadáveres.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ataque\n[description]:Transforma inimigos em cadáveres.\n</BR-PT Translation>\n<German Translation>\n[name]:Angriff\n[description]:Verwandelt Feinde in Leichen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Атака\n[description]:Перетворює ворогів на трупи.\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:공격\n[description]:적을 시체로 만든다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 2,
+    "animationId": 127,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Pred mocným útok nepriateľa uchráň sa!",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 81,
+    "message1": " sa bráni.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Obrana",
+    "note": "<English Translation>\n[name]:Defense\n[description]:Shield yourself from the powerful attacks of your foes!\n</English Translation>\n<Russian Translation>\n[name]:Защита\n[description]:Защитись от сильных атак врага!\n</Russian Translation>\n<Polish Translation>\n[name]:Obrona\n[description]:Uchroń się przed potężnymi atakami wrogów!\n</Polish Translation>\n<Japanese Translation>\n[name]:守る\n[description]:敵の強い攻撃から自分を守る。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Defensa\n[description]:Te protege ante ataques enemigos.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Defesa\n[description]:Proteção contra os poderosos ataques dos inimigos!\n</BR-PT Translation>\n<German Translation>\n[name]:Verteidigung\n[description]:Schützt Euch vor den Angriffen Eurer Widersacher!\n</German Translation>\n<Ukrainian Translation>\n[name]:Захист\n[description]:Захистіть себе від потужної атаки ворога!\n[message1]: захищається.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:방어\n[description]:적의 강력한 공격으로부터 몸을 지켜라!\n[message1]:은(는) 몸을 지키고 있다.\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 11,
+    "speed": 1,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 3,
+    "animationId": 5,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1 - b.def * 1",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 71,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Mnohošvác",
+    "note": "<English Translation>\n[name]:Swipe\n</English Translation>\n<Russian Translation>\n[name]:Растерзать\n</Russian Translation>\n<Polish Translation>\n[name]:Zamach\n</Polish Translation>\n<Japanese Translation>\n[name]:スワイプ\n</Japanese Translation>\n<Spanish Translation>\n[name]:Pasar\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Pancada\n</BR-PT Translation>\n<German Translation>\n[name]:Streich\n</German Translation>\n<Ukrainian Translation>\n[name]:Град хльостів\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:휩쓸기\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 2,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 4,
+    "animationId": 44,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "a.atk * 0.8+70",
+      "type": 1,
+      "variance": 20
+    },
+    "description": "Dobrý nápad.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 77,
+    "message1": " udrel sám seba!",
+    "message2": "",
+    "mpCost": 5,
+    "name": "Špeciálny chmat",
+    "note": "<English Translation>\n[name]:Special move.\n[description]:Good idea.\n</English Translation>\n<Russian Translation>\n[name]:Особый удар.\n[description]:Хорошая мысля.\n</Russian Translation>\n<Polish Translation>\n[name]:Ruch specjalny.\n[description]:Dobry pomysł.\n</Polish Translation>\n<Japanese Translation>\n[name]:特殊技\n[description]:いい考えだ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Artimaña\n[description]:Buena idea.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Golpe especial.\n[description]:Boa ideia.\n</BR-PT Translation>\n<German Translation>\n[name]:Spezialattacke.\n[description]:Is' immer ne gute Idee.\n</German Translation>\n<Ukrainian Translation>\n[name]:Спеціальний захват\n[description]:Гарна ідея.\n[message1]: сам себе вдарив!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:필살기\n[description]:좋은 생각이다.\n[message1]:은(는) 제 몸을 때렸다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 11,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 5,
+    "animationId": 124,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 0.4",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Omračujúci útok štítom.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 10,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 110,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 4,
+    "name": "Dzig do hlavy",
+    "note": "<English Translation>\n[name]:Shield bash\n[description]:A stunning blow.\n</English Translation>\n<Russian Translation>\n[name]:Удар по голове\n[description]:Ошеломляющая атака щитом.\n</Russian Translation>\n<Polish Translation>\n[name]:Uderzenie tarczą\n[description]:Ogłuszające uderzenie.\n</Polish Translation>\n<Japanese Translation>\n[name]:盾突き\n[description]:衝撃的な一撃。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Golpe de escudo\n[description]:Un golpe contundente.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Golpe de Escudo\n[description]:Um golpe atordoante.\n</BR-PT Translation>\n<German Translation>\n[name]:Schildstoß\n[description]:Ein verwirrender Schlag mit dem Schild.\n</German Translation>\n<Ukrainian Translation>\n[name]:Стусан в голову\n[description]:Приголомшлива атака щитом.\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:방패 치기\n[description]:정신이 번쩍 드는 일격.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 6,
+    "animationId": 123,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1 - b.def * 1.6",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Široké seknutie, nejedného nepriateľa zasiahne.\nNebarz dobré proti zbroji.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 120,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 3,
+    "name": "Švih",
+    "note": "<English Translation>\n[name]:Cleave\n[description]:Broad attack, can target many foes.\n</English Translation>\n<Russian Translation>\n[name]:Взмах\n[description]:Широкий удар, поражающий несколько противников.\nПлох против брони.\n</Russian Translation>\n<Polish Translation>\n[name]:Rozerwanie\n[description]:Szeroki atak mogący trafić wielu przeciwników.\n</Polish Translation>\n<Japanese Translation>\n[name]:切り裂く\n[description]:複数の敵をターゲットにした広範囲攻撃。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Barrido\n[description]:Amplio rango, puede alcanzar a numerosos enemigos.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Fender\n[description]:Ataque amplo, pode atingir muitos inimigos.\n</BR-PT Translation>\n<German Translation>\n[name]:Schnitt\n[description]:Breiter Schnitt, kann mehrere Feinde gleichzeitig erfassen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Замах\n[description]:Широка атака, що може вразити більше ніж одного ворога.\nОднак не є дуже добра проти суперників у броні.\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:베어 넘기기\n[description]:넓게 베는 공격. 여러 적을 노릴 수 있다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 2,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 90,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 7,
+    "animationId": 26,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "",
+      "type": 1,
+      "variance": 0
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 17,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Vražda",
+    "note": "<English Translation>\n[name]:Murder\n[description]:Murder\n</English Translation>\n<Russian Translation>\n[name]:Убийство\n[description]:Murder\n</Russian Translation>\n<Polish Translation>\n[name]:Morderstwo\n[description]:Morderstwo\n</Polish Translation>\n<Japanese Translation>\n[name]:殺人\n[description]:殺人\n</Japanese Translation>\n<Spanish Translation>\n[name]:Asesinato\n[description]:Asesinato\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Assassinar\n[description]:Assassinar\n</BR-PT Translation>\n<German Translation>\n[name]:Mordschlag\n[description]:Mord\n</German Translation>\n<Ukrainian Translation>\n[name]:Вбивство\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:살해\n[description]:살해\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 8,
+    "animationId": 122,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "55",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Lieči i chráni.",
+    "effects": [
+      {
+        "code": 31,
+        "dataId": 3,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 31,
+        "dataId": 0,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 0.1,
+        "value2": 50
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 72,
+    "message1": " sa modlí.",
+    "message2": "",
+    "mpCost": 7,
+    "name": "Požehnanie",
+    "note": "<English Translation>\n[name]:Blessing\n[description]:The Lord heals and protects.\n</English Translation>\n<Russian Translation>\n[name]:Благословение\n[description]:Исцеляет и защищает.\n</Russian Translation>\n<Polish Translation>\n[name]:Błogosławieństwo\n[description]:Pan leczy i chroni.\n</Polish Translation>\n<Japanese Translation>\n[name]:祝福\n[description]:神は癒して守ってくれる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Bendición\n[description]:Dios te guarda y bendice.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Bênção\n[description]:O Senhor cura e protege.\n</BR-PT Translation>\n<German Translation>\n[name]:Segen\n[description]:Der HERR heilt und beschützt.\n</German Translation>\n<Ukrainian Translation>\n[name]:Благословення\n[description]:Зцілює та захищає.\n[message1]: молиться.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:축복\n[description]:주님께서 치유하고 지켜 주신다.\n[message1]:은(는) 기도를 올린다.\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 8,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 10
+  },
+  {
+    "id": 9,
+    "animationId": 15,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.addState(9); a.atk * 3.1 - b.def * 0.1",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Najnovšia technológia, žiaden nepriateľ proti nej neobstojí.\nPo výstrele treba jedno kolo nabíjať.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 4,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 104,
+    "message1": " strieľa.",
+    "message2": "",
+    "mpCost": 5,
+    "name": "Arkebuza",
+    "note": "<English Translation>\n[name]:Gun\n[description]:Latest technology, no enemy will withstands it's might.\n</English Translation>\n<Russian Translation>\n[name]:Аркебуза\n[description]:Новейшая технология, против которой не устоит не один враг.\nПосле выстрела перезарядка один ход.\n</Russian Translation>\n<Polish Translation>\n[name]:Samopał\n[description]:Najnowsza technologia, żaden nieprzyjaciel jej się nie oprze.\\n Po wystrzale trzeba<br> \r\nprzeładować przez jedną turę.\n</Polish Translation>\n<Japanese Translation>\n[name]:銃\n[description]:最新の武器。 これを食らって生き残る敵はいないだろう。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Arcabuz\n[description]:Invención moderna, no hay enemigo que resista su disparo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Pistola\n[description]:Tecnologia de ponta, nenhum inimigo resiste ao seu poder.\n</BR-PT Translation>\n<German Translation>\n[name]:Feuerwaffe\n[description]:Der neueste Schrei, kein Feind wird ihrer Kraft ebenbürtig sein.\n</German Translation>\n<Ukrainian Translation>\n[name]:Аркебуза\n[description]:Новітня технологія, проти якої не вистоїть жоден ворог.\nПісля кожного пострілу потрібно перезарядити.\n[message1]: стріляє.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:총\n[description]:최신 기술. 어떤 적도 그 위력을 견디지 못한다.\n[message1]:이(가) 총을 쏜다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 10,
+    "animationId": 2,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 0.4",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 10,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 76,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Omráčenie",
+    "note": "<English Translation>\n[name]:Stunning blow\n[description]:Stuns.\n</English Translation>\n<Russian Translation>\n[name]:Ошеломление\n[description]:Stuns.\n</Russian Translation>\n<Polish Translation>\n[name]:Ogłuszające uderzenie\n[description]:Ogłusza.\n</Polish Translation>\n<Japanese Translation>\n[name]:スタン攻撃\n[description]:敵をスタンさせる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Golpe contundente\n[description]:Aturde.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Golpe Atordoante\n[description]:Atordoa.\n</BR-PT Translation>\n<German Translation>\n[name]:Verwirrungsschlag\n[description]:Verwirrt.\n</German Translation>\n<Ukrainian Translation>\n[name]:Приголомшуюча атака\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:기절 일격\n[description]:기절시킨다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 11,
+    "animationId": 1,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1 - b.def * 1",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 76,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Udrenie",
+    "note": "<English Translation>\n[name]:Slam\n</English Translation>\n<Russian Translation>\n[name]:Удар\n</Russian Translation>\n<Polish Translation>\n[name]:Trzaśnięcie\n</Polish Translation>\n<Japanese Translation>\n[name]:叩きつける\n</Japanese Translation>\n<Spanish Translation>\n[name]:Golpe poderoso\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Batida\n</BR-PT Translation>\n<German Translation>\n[name]:Zermalmen\n</German Translation>\n<Ukrainian Translation>\n[name]:Гупань\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:내려치기\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 12,
+    "animationId": 130,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "a.atk * 1.1- b.def * 0.2",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Prerazí aj tie najhodnotnejšie zbroje",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 108,
+    "message1": "útočí budzogáňom",
+    "message2": "",
+    "mpCost": 3,
+    "name": "Drtina",
+    "note": "<English Translation>\n[name]:Crushing blow\n[description]:No need piercing the armor when you can crush the man inside.\n</English Translation>\n<Russian Translation>\n[name]:Дробящий удар\n[description]:Пробивает даже самую прочную броню.\n</Russian Translation>\n<Polish Translation>\n[name]:Miażdżące uderzenie\n[description]:Po co przeszywać zbroję, gdy możesz zmiażdżyć wszystko, co znajduje się pod nią.\n</Polish Translation>\n<Japanese Translation>\n[name]:粉砕攻撃\n[description]:外側から押し潰すことができれば、 相手の鎧を突き刺すのは無意味。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Golpe aplastante\n[description]:No es preciso perforar armaduras si puedes aplastar a quien la porta.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Golpe Esmagador\n[description]:Não tem por que perfurar a armadura quando se pode esmagar o homem que está por dentro.\n</BR-PT Translation>\n<German Translation>\n[name]:Zertrümmernder Schlag\n[description]:Wozu die Rüstung durchdringen wenn man auch einfach den Mann darin zerquetschen kann.\n</German Translation>\n<Ukrainian Translation>\n[name]:Дробильний удар\n[description]:Пробиває навіть найдорожчу броню.\n[message1]: атакує булавою.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:분쇄 일격\n[description]:갑옷을 뚫을 필요 없다. 안에 든 사람을 으스러뜨리면 되니까.\n[message1]:이(가) 철퇴를 휘두른다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 13,
+    "animationId": 2,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1 - b.def * 0.8",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 76,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Úder",
+    "note": "<English Translation>\n[name]:Strike\n[description]:Strikes.\n</English Translation>\n<Russian Translation>\n[name]:Удар\n[description]:Strikes.\n</Russian Translation>\n<Polish Translation>\n[name]:Uderzenie\n[description]:Uderza.\n</Polish Translation>\n<Japanese Translation>\n[name]:強攻\n[description]:力強く攻撃する。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Golpe\n[description]:Golpea.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Golpear\n[description]:Golpeia.\n</BR-PT Translation>\n<German Translation>\n[name]:Hieb\n[description]:Hieb.\n</German Translation>\n<Ukrainian Translation>\n[name]:Удар\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:타격\n[description]:후려친다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 14,
+    "animationId": 3,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 104,
+    "message1": "strieľa",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Výstrel",
+    "note": "<English Translation>\n[name]:Gunshot\n</English Translation>\n<Russian Translation>\n[name]:Выстрел\n</Russian Translation>\n<Polish Translation>\n[name]:Wystrzał\n</Polish Translation>\n<Japanese Translation>\n[name]:銃撃\n</Japanese Translation>\n<Spanish Translation>\n[name]:Disparo\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Tiro com Arma\n</BR-PT Translation>\n<German Translation>\n[name]:Schuss\n</German Translation>\n<Ukrainian Translation>\n[name]:Постріл\n[message1]: стріляє.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:사격\n[message1]:이(가) 쏜다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 15,
+    "animationId": 4,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1.1 - b.def * 0.8",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 293,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Švác",
+    "note": "<English Translation>\n[name]:Maul\n[description]:Mauls.\n</English Translation>\n<Russian Translation>\n[name]: Терзать.\n[description]:Mauls.\n</Russian Translation>\n<Polish Translation>\n[name]:Grad ciosów\n</Polish Translation>\n<Japanese Translation>\n[name]:ひっかく\n[description]:敵をひっかく。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Mazazo\n[description]:Da con el mazo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Destroçar\n[description]:Destroça.\n</BR-PT Translation>\n<German Translation>\n[name]:Hammerschlag\n[description]:Ein Schlag der Ohren klingeln lässt.\n</German Translation>\n<Ukrainian Translation>\n[name]:Хльост\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:후려치기\n[description]:후려갈긴다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 16,
+    "animationId": 6,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1.1 - b.def * 0.5",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 112,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Zornhau",
+    "note": "<English Translation>\n[name]:Zornhau\n[description]:Delicate drink of a healing sort.\n</English Translation>\n<Russian Translation>\n[name]:Зорнхау\n</Russian Translation>\n<Polish Translation>\n[name]:Zornhau\n[description]:Delikatny napój o właściwościach leczniczych.\n</Polish Translation>\n<Japanese Translation>\n[name]:Zornhau\n[description]:口の中で溶けて傷を癒す飲み物。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Zornhau\n[description]: Primorosa bebida con propiedades curativas.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Zornhau\n[description]:Bebida curativa delicada.\n</BR-PT Translation>\n<German Translation>\n[name]:Zornhau\n[description]:Delikates Getränk, heilt.\n</German Translation>\n<Ukrainian Translation>\n[name]:Цорнгау\n[description]:Потужний випад з мечем по діагоналі.\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:분노의 일격\n[description]:분노를 실어 내려 베는 일격.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 4,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 17,
+    "animationId": 22,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "a.atk * 1.4",
+      "type": 1,
+      "variance": 5
+    },
+    "description": "Mierený útok do slabín zbroje.\nZnižuje obranu nepriateľa.",
+    "effects": [
+      {
+        "code": 32,
+        "dataId": 3,
+        "value1": 5,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 3,
+        "value1": 5,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 74,
+    "message1": "bodá do slabiny",
+    "message2": "",
+    "mpCost": 3,
+    "name": "Halbschwert",
+    "note": "<English Translation>\n[name]:Halfswording\n[description]:A precise attack targeting the weakpoints of armour.\nDrastically reduces opponent's armour.\n</English Translation>\n<Russian Translation>\n[name]:Выпад\n[description]:Атака, нацеленная в слабую часть брони.\nСнижает защиту противника.\n</Russian Translation>\n<Polish Translation>\n[name]:Półmiecz\n[description]:Precyzyjny atak wymierzony w słabe punkty pancerza\nDrastycznie zmniejsza pancerz przeciwnika.\n</Polish Translation>\n<Japanese Translation>\n[name]:ハーフソード\n[description]:剣の刃を掴み敵の急所を刺す。 \n敵の防御力を下げる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Halbschwert\n[description]:Ataque preciso dirigido a puntos débiles de la armadura.\nMerma drásticamente la armadura del oponente.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Meia-espadada\n[description]:Um ataque preciso que visa os pontos fracos da armadura.\nReduz drasticamente a armadura do oponente.\n</BR-PT Translation>\n<German Translation>\n[name]:Halbschwerttechnik\n[description]:Eine präzise Attacke auf die Schwachstellen der Rüstung.\n Reduziert Feindesrüstung drastisch \n</German Translation>\n<Ukrainian Translation>\n[name]:Напівмеч\n[description]:Прицільна атака у вразливе місце обладунку.\nЗнижує захист ворога.\n[message1]: б’є в пах.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:반검술\n[description]:갑옷의 빈틈을 노리는 정밀한 공격.\n상대의 방어를 크게 떨어뜨린다.\n[message1]:이(가) 빈틈을 찌른다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 18,
+    "animationId": 7,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Decimuje morálku nepriateľov.\nZnižuje útok i obranu.",
+    "effects": [
+      {
+        "code": 32,
+        "dataId": 2,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 3,
+        "value1": 3,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 73,
+    "message1": "",
+    "message2": "",
+    "mpCost": 4,
+    "name": "Trúba",
+    "note": "<English Translation>\n[name]:Horn\n[description]:Lowers Attack and Defense of enemies.\n</English Translation>\n<Russian Translation>\n[name]:Рог\n[description]:Уничтожает моральный дух противника.\nСнижает урон и защиту.\n</Russian Translation>\n<Polish Translation>\n[name]:Róg\n[description]:Obniża atak i obronę przeciwników.\n</Polish Translation>\n<Japanese Translation>\n[name]:ホルン\n[description]:敵の攻撃力と防御力を低下させる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Corneta\n[description]:Diezma la moral de los enemigos.\nReduce su ataque y defensa.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Chifre\n[description]:Reduz o Ataque e a Defesa dos inimigos.\n</BR-PT Translation>\n<German Translation>\n[name]:Horn\n[description]:Senkt Angriff und Verteidigung der Feinde.\n</German Translation>\n<Ukrainian Translation>\n[name]:Труба\n[description]:Знижує бойовий дух ворогів.\nЩо зменшує силу їх атак, та їх захист.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:뿔나팔\n[description]:적의 공격과 방어를 떨어뜨린다.\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 2,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 19,
+    "animationId": 28,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 32,
+        "dataId": 2,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 3,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 0,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 1,
+        "value1": 3,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 298,
+    "message1": "kričí.",
+    "message2": "",
+    "mpCost": 1,
+    "name": "Bojový pokrik",
+    "note": "<English Translation>\n[name]:War cry\n</English Translation>\n<Russian Translation>\n[name]:Боевой клич\n</Russian Translation>\n<Polish Translation>\n[name]:Okrzyk wojenny\n</Polish Translation>\n<Japanese Translation>\n[name]:雄叫び\n</Japanese Translation>\n<Spanish Translation>\n[name]:Grito de guerra\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Grito de Guerra\n</BR-PT Translation>\n<German Translation>\n[name]:Kriegsschrei\n</German Translation>\n<Ukrainian Translation>\n[name]:Бойовий клич\n[message1]: кричить.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:함성\n[message1]:이(가) 함성을 지른다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 2,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 20,
+    "animationId": 29,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "a.atk * 0.9 - b.def * 0.8",
+      "type": 1,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 4,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 78,
+    "message1": "bodá.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Ubodanie",
+    "note": "<English Translation>\n[name]:Stab\n</English Translation>\n<Russian Translation>\n[name]:Укол ножом\n</Russian Translation>\n<Polish Translation>\n[name]:Dźgnięcie\n</Polish Translation>\n<Japanese Translation>\n[name]:刺す\n</Japanese Translation>\n<Spanish Translation>\n[name]:Puñalada\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Apunhalar\n</BR-PT Translation>\n<German Translation>\n[name]:Stich\n</German Translation>\n<Ukrainian Translation>\n[name]:Колючий удар\n[message1]: штрикає.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:찌르기\n[message1]:이(가) 찌른다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 21,
+    "animationId": 30,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "a.atk * 1.1 - b.def * 0.8",
+      "type": 1,
+      "variance": 20
+    },
+    "description": "Vykrváca nepriateľ raz dva.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 4,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 78,
+    "message1": "",
+    "message2": "",
+    "mpCost": 4,
+    "name": "Ubodanie",
+    "note": "<English Translation>\n[name]:Stab\n[description]:Make your foes bleed.\n</English Translation>\n<Russian Translation>\n[name]:Укол ножом\n[description]:Пускает кровь врагу на раз два.\n</Russian Translation>\n<Polish Translation>\n[name]:Dźgnięcie\n[description]:Wykrwawia nieprzyjaciół raz dwa.\n</Polish Translation>\n<Japanese Translation>\n[name]:刺す\n[description]:敵に出血させる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Puñalada\n[description]:Haz sangrar a tus enemigos.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Apunhalar\n[description]:Faz seus inimigos sangrarem.\n</BR-PT Translation>\n<German Translation>\n[name]:Stich\n[description]:Mögen Eure Feinde verbluten.\n</German Translation>\n<Ukrainian Translation>\n[name]:Колючий удар\n[description]:Змусить ваших ворогів кровоточити, один або два рази.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:찌르기\n[description]:적에게 출혈을 일으킨다.\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 22,
+    "animationId": 24,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Možno vydesí nepriateľov.\nVydesení nepriatelia sú neaktívny, až kým ich nezraníš.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 7,
+        "value1": 0.3,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 60,
+    "message1": "",
+    "message2": "",
+    "mpCost": 4,
+    "name": "Výzva",
+    "note": "<English Translation>\n[name]:Challenge\n[description]:May frighten enemies.\nAffected enemies remain inactive until damaged.\n</English Translation>\n<Russian Translation>\n[name]:Вызов\n[description]:Может напугать врагов. Напуганные враги не активны, пока их не ранишь.\n</Russian Translation>\n<Polish Translation>\n[name]:Wyzwanie\n[description]:Może wystraszyć nieprzyjaciół.\nWystraszeni przeciwnicy pozostają nieaktywni, dopóki ich nie zranisz.\n</Polish Translation>\n<Japanese Translation>\n[name]:挑む\n[description]:敵に恐怖を与える可能性がある。 \n恐怖している敵はダメージを受けるまで動かない。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Desafío\n[description]:Puede asustar al enemigo.\nLos enemigos afectados permanecen inactivos hasta recibir algún daño.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Desafio\n[description]:Pode assustar os inimigos.\nInimigos afetados permanecem inativos até sofrerem dano.\n</BR-PT Translation>\n<German Translation>\n[name]:Herausfordern\n[description]:Könnte Feinde verschrecken.\nBetroffene Feinde verbleiben inaktiv bis sie verletzt werden.\n</German Translation>\n<Ukrainian Translation>\n[name]:Виклик\n[description]:Може настрашити ворогів.\nТакі вороги будуть неактивні, допоки ви їм не заподієте шкоди.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:도발\n[description]:적을 겁줄 수 있다.\n겁먹은 적은 피해를 입을 때까지 움직이지 않는다.\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 2,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 23,
+    "animationId": 42,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Zbaví ťa všetkých nepríjemností",
+    "effects": [
+      {
+        "code": 22,
+        "dataId": 5,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 10,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 4,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 4,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 70,
+    "message1": "",
+    "message2": "",
+    "mpCost": 2,
+    "name": "Vysvätenie",
+    "note": "<English Translation>\n[name]:Sanctify\n[description]:Will rid you of all ailments.\n</English Translation>\n<Russian Translation>\n[name]:Освящение\n[description]:Избавляет от всех отрицательных эффектов.\n</Russian Translation>\n<Polish Translation>\n[name]:Uświęcenie\n[description]:Pozbawia wszelkich nieprzyjemności.\n</Polish Translation>\n<Japanese Translation>\n[name]:浄化\n[description]:全てのステータス異常を治す。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Santificar\n[description]:Despójate de todo mal.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Santificar\n[description]:Cura todas as doenças.\n</BR-PT Translation>\n<German Translation>\n[name]:Segnen\n[description]:Heilt sämtliche Eurer Beschwerden.\n</German Translation>\n<Ukrainian Translation>\n[name]:Освячення\n[description]:Позбавить вас усіх нездужань.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:축성\n[description]:모든 상태 이상을 없애 준다.\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 7,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 24,
+    "animationId": 43,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Nepriateľa pripraví o všetky výhody.",
+    "effects": [
+      {
+        "code": 33,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 33,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 5,
+        "value1": 0.1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 8,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 69,
+    "message1": "",
+    "message2": "",
+    "mpCost": 2,
+    "name": "Očista",
+    "note": "<English Translation>\n[name]:Purge\n[description]:Removes all buffs from the enemy.\n</English Translation>\n<Russian Translation>\n[name]:Очищение\n[description]:Снимает с противника все положительные эффекты\n</Russian Translation>\n<Polish Translation>\n[name]:Egzorcyzm\n[description]:Usuwa wszystkie wzmocnienia wroga.\n</Polish Translation>\n<Japanese Translation>\n[name]:デスペル\n[description]:敵のバフを無効にする。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Purga\n[description]:Despoja al enemigo de todo efecto positivo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Purgar\n[description]:Remove todos os benefícios do inimigo.\n</BR-PT Translation>\n<German Translation>\n[name]:Säubern\n[description]:Entfernt sämtliche Boni des Gegners.\n</German Translation>\n<Ukrainian Translation>\n[name]:Очищення\n[description]:Позбавляє ворога всіх вигод.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:정화\n[description]:적의 모든 강화 효과를 없앤다.\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 25,
+    "animationId": 40,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1.6 - b.def * 0.7",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Oslepí, keď sa do očka strafí.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 5,
+        "value1": 0.75,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 106,
+    "message1": " strieľa.",
+    "message2": "",
+    "mpCost": 3,
+    "name": "Luk",
+    "note": "<English Translation>\n[name]:Bow\n[description]:High chance to blind the enemy.\n</English Translation>\n<Russian Translation>\n[name]:Лук\n[description]:Ослепляет при попадании в глаз.\n</Russian Translation>\n<Polish Translation>\n[name]:Łuk\n[description]:Oślepi przeciwnika, jeśli trafi w oko.\n</Polish Translation>\n<Japanese Translation>\n[name]:弓\n[description]:敵を盲目にする可能性が高い。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Arco\n[description]:Alta probabilidad de cegar al enemigo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Arco\n[description]:Chance elevada de cegar o inimigo.\n</BR-PT Translation>\n<German Translation>\n[name]:Bogen\n[description]:Hohe Chance den Feind erblinden zu lassen\n</German Translation>\n<Ukrainian Translation>\n[name]:Лук\n[description]:Осліпне той кому стріла в око попаде.\n[message1]: стріляє.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:활\n[description]:높은 확률로 적의 눈을 멀게 한다.\n[message1]:이(가) 활을 쏜다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 26,
+    "animationId": 39,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1.8 - b.def * 0.4",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "Útok prerážajúci zbroje.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 0,
+        "value1": 5,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 105,
+    "message1": " strieľa.",
+    "message2": "",
+    "mpCost": 5,
+    "name": "Kuša",
+    "note": "<English Translation>\n[name]:Crossbow\n[description]:Piercing attack, surpassing armor.\n</English Translation>\n<Russian Translation>\n[name]:Арбалет\n[description]:Атакует, пробивая защиту.\n</Russian Translation>\n<Polish Translation>\n[name]:Kusza\n[description]:Atak przebijający zbroję.\n</Polish Translation>\n<Japanese Translation>\n[name]:クロスボウ\n[description]:敵の鎧を貫通する。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Ballesta\n[description]:Ataque perforante. Atraviesa armaduras.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Balestra\n[description]:Ataque perfurante, atravessa a armadura.\n</BR-PT Translation>\n<German Translation>\n[name]:Armbrust\n[description]:Ignoriert Rüstung.\n</German Translation>\n<Ukrainian Translation>\n[name]:Самостріл\n[description]:Бронебійна атака.\n[message1]: стріляє.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:석궁\n[description]:갑옷을 꿰뚫는 공격.\n[message1]:이(가) 석궁을 쏜다!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 27,
+    "animationId": 27,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "a.atk * 1 - b.def * 0.8",
+      "type": 1,
+      "variance": 10
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 3,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 0,
+        "value1": 3,
+        "value2": 0
+      }
+    ],
+    "hitType": 1,
+    "iconIndex": 79,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Hryz",
+    "note": "<English Translation>\n[name]:Bite\n[description]:Strikes.\n</English Translation>\n<Russian Translation>\n[name]:Укус\n[description]:Strikes.\n</Russian Translation>\n<Polish Translation>\n[name]:Ugryzienie\n[description]:Uderza.\n</Polish Translation>\n<Japanese Translation>\n[name]:噛みつく\n[description]:敵を噛む。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Mordisco\n[description]:Muerde.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Mordida\n[description]:Golpeia.\n</BR-PT Translation>\n<German Translation>\n[name]:Biss\n[description]:Tut weh.\n</German Translation>\n<Ukrainian Translation>\n[name]:Укус\n[message1]: кусає.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:물어뜯기\n[description]:물어뜯는다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 28,
+    "animationId": 0,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 0,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Svätosť",
+    "note": "\n<Ukrainian Translation>\n[name]:Святість\n</Ukrainian Translation>\n<Korean Translation>\n[name]:신성\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 29,
+    "animationId": 31,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 31,
+        "dataId": 2,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 31,
+        "dataId": 2,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 32,
+        "dataId": 0,
+        "value1": 3,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 297,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Rozdrapenosť",
+    "note": "<English Translation>\n[name]:Enrage\n</English Translation>\n<Russian Translation>\n[name]:Растерзание\n</Russian Translation>\n<Polish Translation>\n[name]:Szał\n</Polish Translation>\n<Japanese Translation>\n[name]:挑発\n</Japanese Translation>\n<Spanish Translation>\n[name]:Provocar\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Enfurecer\n</BR-PT Translation>\n<German Translation>\n[name]:Wut\n</German Translation>\n<Ukrainian Translation>\n[name]:Лють\n</Ukrainian Translation>\n<Korean Translation>\n[name]:격분\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 11,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 30,
+    "animationId": 34,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 31,
+        "dataId": 3,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 8,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 71,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Čoro-moro",
+    "note": "<English Translation>\n[name]:Hogus-Bogus\n</English Translation>\n<Russian Translation>\n[name]:Фокус-покус\n</Russian Translation>\n<Polish Translation>\n[name]:Hokus-pokus\n</Polish Translation>\n<Japanese Translation>\n[name]:アバタケダブラ\n</Japanese Translation>\n<Spanish Translation>\n[name]:Galimatías\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Abracadabra\n</BR-PT Translation>\n<German Translation>\n[name]:Hokuspokus\n</German Translation>\n<Ukrainian Translation>\n[name]:Фіґлі-міґлі\n</Ukrainian Translation>\n<Korean Translation>\n[name]:얼렁뚱땅\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 7,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 31,
+    "animationId": 1,
+    "damage": {
+      "critical": false,
+      "elementId": -1,
+      "formula": "",
+      "type": 0,
+      "variance": 0
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 77,
+    "message1": " útočí.",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Chmat",
+    "note": "<English Translation>\n[name]:Grapple\n[description]:Murder\n</English Translation>\n<Russian Translation>\n[name]:Захват\n[description]:Murder\n</Russian Translation>\n<Polish Translation>\n[name]:Chwyt\n[description]:Morderstwo\n</Polish Translation>\n<Japanese Translation>\n[name]:掴み合い\n[description]:殺す。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Agarre\n[description]:Asesinato\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Agarrar\n[description]:Assassinar\n</BR-PT Translation>\n<German Translation>\n[name]:Griff\n[description]:Greift.\n</German Translation>\n<Ukrainian Translation>\n[name]:Захват\n[message1]: атакує.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:붙잡기\n[description]:움켜쥐고 짓누른다.\n[message1]:의 공격!\n</Korean Translation>",
+    "occasion": 1,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 32,
+    "animationId": 19,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "a.atk * 1.5",
+      "type": 1,
+      "variance": 20
+    },
+    "description": "Mocný útok, nepriateľia horia.\nMožno aj ich oslepí všetok ten oheň.",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 5,
+        "value1": 0.4,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 107,
+    "message1": "",
+    "message2": "",
+    "mpCost": 5,
+    "name": "Ohnivé svetlo",
+    "note": "<English Translation>\n[name]:Burning light\n[description]:Powerful attack that sets enemies on fire.\nMay even blind the enemy.\n</English Translation>\n<Russian Translation>\n[name]:Опаляющий свет\n[description]:Мощная атака, поджигающая врага.\nВозможно, огонь также сможет его ослепить.\n</Russian Translation>\n<Polish Translation>\n[name]:Palący blask\n[description]:Potężny atak podpalający przeciwników.\nOgień może ich nawet oślepić.\n</Polish Translation>\n<Japanese Translation>\n[name]:炎光\n[description]:敵を燃やす強力な攻撃。 \n敵を盲目にする可能性もある。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Luz ardiente\n[description]:Poderoso ataque que hará arder a enemigos.\nPuede cegar.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Luz Ardente\n[description]:Ataque poderoso que incendeia os inimigos.\nPode até cegar.\n</BR-PT Translation>\n<German Translation>\n[name]:Gleißendes Licht\n[description]:Kraftvoller Angriff der Feinde in Brand steckt.\nLässt Feinde vielleicht sogar erblinden.\n</German Translation>\n<Ukrainian Translation>\n[name]:Полум’яне світло\n[description]:Потужна атака, що підпалює ворогів.\nМожливо це полум’я навіть їх засліпить.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:타오르는 빛\n[description]:적을 불태우는 강력한 공격.\n불길에 적의 눈이 멀 수도 있다.\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 33,
+    "animationId": 37,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "2",
+      "type": 2,
+      "variance": 0
+    },
+    "description": "",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 296,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Hlboký pohľad",
+    "note": "<English Translation>\n[name]:Deep gaze\n</English Translation>\n<Russian Translation>\n[name]:Бездонный взгляд\n</Russian Translation>\n<Polish Translation>\n[name]:Głębokie spojrzenie\n</Polish Translation>\n<Japanese Translation>\n[name]:じっと見つめる\n</Japanese Translation>\n<Spanish Translation>\n[name]:Mirada penetrante\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Olhar Profundo\n</BR-PT Translation>\n<German Translation>\n[name]:Silberblick\n</German Translation>\n<Ukrainian Translation>\n[name]:Глибокий погляд\n</Ukrainian Translation>\n<Korean Translation>\n[name]:깊은 응시\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 34,
+    "animationId": 38,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 31,
+        "dataId": 2,
+        "value1": 3,
+        "value2": 0
+      },
+      {
+        "code": 31,
+        "dataId": 2,
+        "value1": 3,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 295,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Agitácia",
+    "note": "<English Translation>\n[name]:Agitation\n</English Translation>\n<Russian Translation>\n[name]:Агитация\n</Russian Translation>\n<Polish Translation>\n[name]:Podburzenie\n</Polish Translation>\n<Japanese Translation>\n[name]:イライラ\n</Japanese Translation>\n<Spanish Translation>\n[name]:Agitación\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Agitação\n</BR-PT Translation>\n<German Translation>\n[name]:Agitation\n</German Translation>\n<Ukrainian Translation>\n[name]:Агітація\n</Ukrainian Translation>\n<Korean Translation>\n[name]:선동\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 2,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 7,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 35,
+    "animationId": 0,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "6",
+      "type": 2,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 292,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Dehonestácia",
+    "note": "<English Translation>\n[name]:Disgrace\n</English Translation>\n<Russian Translation>\n[name]:Подлость\n</Russian Translation>\n<Polish Translation>\n[name]:Hańba\n</Polish Translation>\n<Japanese Translation>\n[name]:うんざり\n</Japanese Translation>\n<Spanish Translation>\n[name]:Deshonra\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Desgraça\n</BR-PT Translation>\n<German Translation>\n[name]:Abscheulichkeit\n</German Translation>\n<Ukrainian Translation>\n[name]:Наклеп\n</Ukrainian Translation>\n<Korean Translation>\n[name]:모욕\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 2,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 36,
+    "animationId": 0,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 9,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 190,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "Nabíjanie",
+    "note": "<English Translation>\n[name]:Loading\n</English Translation>\n<Russian Translation>\n[name]:Перезарядка\n</Russian Translation>\n<Polish Translation>\n[name]:Wczytywanie\n</Polish Translation>\n<Japanese Translation>\n[name]:ロード中\n</Japanese Translation>\n<Spanish Translation>\n[name]:Cargando\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Carregando\n</BR-PT Translation>\n<German Translation>\n[name]:Laden\n</German Translation>\n<Ukrainian Translation>\n[name]:Перезаряджання\n</Ukrainian Translation>\n<Korean Translation>\n[name]:장전\n</Korean Translation>",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 11,
+    "speed": 0,
+    "stypeId": 0,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 37,
+    "animationId": 0,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 0,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "",
+    "note": "",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  },
+  {
+    "id": 38,
+    "animationId": 0,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 0,
+    "message1": "",
+    "message2": "",
+    "mpCost": 0,
+    "name": "",
+    "note": "",
+    "occasion": 0,
+    "repeats": 1,
+    "requiredWtypeId1": 0,
+    "requiredWtypeId2": 0,
+    "scope": 1,
+    "speed": 0,
+    "stypeId": 1,
+    "successRate": 100,
+    "tpCost": 0,
+    "tpGain": 0
+  }
+]

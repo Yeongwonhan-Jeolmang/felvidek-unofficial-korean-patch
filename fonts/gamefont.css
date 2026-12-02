@@ -1,0 +1,21 @@
+@font-face {
+    font-family: GameFont;
+    src: url("ArgestaHeadline-Regular.otf");
+}
+
+/* Korean: Hangul glyphs come from Felvidek Hangul, a version of Nanum Myeongjo scaled to
+   match Argesta Headline (SIL OFL 1.1, see FelvidekHangul-OFL.txt).
+   unicode-range means every other character still uses Argesta. */
+@font-face {
+    font-family: GameFont;
+    src: url("FelvidekHangul-Regular.ttf");
+    unicode-range: U+1100-11FF, U+3000-303F, U+3130-318F, U+AC00-D7A3;
+}
+
+
+.IIV::-webkit-media-controls-play-button,
+video::-webkit-media-controls-start-playback-button {
+    opacity: 0;
+    pointer-events: none;
+    width: 5px;
+}

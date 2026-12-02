@@ -1,0 +1,463 @@
+[
+  null,
+  {
+    "id": 1,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER-player",
+    "classId": 1,
+    "equips": [
+      1,
+      1,
+      0,
+      3,
+      0
+    ],
+    "faceIndex": 0,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Paľo",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Pavol\n[nickname]:Pali\n[profile]:Veteran from a crusade against the Turks in the Balkans.\n</English Translation>\n<Russian Translation>\n[name]:Павол\n[nickname]:Пали\n[profile]:Ветеран походов против турок на Балканах.\n</Russian Translation>\n<Polish Translation>\n[name]:Pavol\n[nickname]:Pali\n[profile]:Weteran wyprawy krzyżowej przeciwko Turkom na Bałkanach.\n</Polish Translation>\n<Japanese Translation>\n[name]:パヴォル\n[nickname]:パヴォル\n[profile]:バルカン半島でトルコ軍と勇敢に戦った元戦士。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Pavol\n[nickname]:Pavol\n[profile]:Veterano de una cruzada contra los turcos en los Balcanes.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Pavol\n[nickname]:Pali\n[profile]:Veterano de uma cruzada contra os turcos nos Bálcãs.\n</BR-PT Translation>\n<German Translation>\n[name]:Pavol\n[nickname]:Pali\n[profile]:Veteran eines Kreuzzugs gegen die Türken im Balkan.\n</German Translation>\n<Ukrainian Translation>\n[name]:Павол\n[profile]:Ветеран хрестового походу проти турків на Балканах.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:파볼\n[nickname]:팔리\n[profile]:발칸에서 튀르크에 맞선 십자군 원정의 참전 용사.\n</Korean Translation>",
+    "profile": "Veterán z križiackej výpravy proti Turkom na Balkáne."
+  },
+  {
+    "id": 2,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER2-player2",
+    "classId": 4,
+    "equips": [
+      1,
+      0,
+      0,
+      0,
+      4
+    ],
+    "faceIndex": 4,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Matej",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Matej\n[nickname]:Maťo\n[profile]:Monk from Debrecen monastery.\n</English Translation>\n<Russian Translation>\n[name]:Матей\n[nickname]:Maťo\n[profile]:Монах из Дебреценского монастыря.\n</Russian Translation>\n<Polish Translation>\n[name]:Matej\n[nickname]:Maťo\n[profile]:Mnich z klasztoru w Debreczynie.\n</Polish Translation>\n<Japanese Translation>\n[name]:マテイ\n[nickname]:マテイ\n[profile]:デブレツェンの修道院からの修道士。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Mateo\n[nickname]:Matei\n[profile]:Fraile del monasterio de Debrecen.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Matej\n[nickname]:Mat'o\n[profile]:Monge do monastério de Debrecen.\n</BR-PT Translation>\n<German Translation>\n[name]:Matej\n[nickname]:Maťo\n[profile]:Mönch des Debrecen-Klosters.\n</German Translation>\n<Ukrainian Translation>\n[name]:Матей\n[profile]:Монах з Дебреценського монастиря.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:마테이\n[nickname]:마툐\n[profile]:데브레첸 수도원의 수도사.\n</Korean Translation>",
+    "profile": "Mních z Debrecínskej farnosti."
+  },
+  {
+    "id": 3,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QKULKEK-kulkek",
+    "classId": 6,
+    "equips": [
+      1,
+      1,
+      2,
+      0,
+      4
+    ],
+    "faceIndex": 4,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Vecheť",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Dick\n</English Translation>\n<Russian Translation>\n[name]:Залупий\n</Russian Translation>\n<Polish Translation>\n[name]:Wrzód\n</Polish Translation>\n<Japanese Translation>\n[name]:リチャード\n</Japanese Translation>\n<Spanish Translation>\n[name]:Mangurrián\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Tico\n</BR-PT Translation>\n<German Translation>\n[name]:Aya\n</German Translation>\n<Ukrainian Translation>\n[name]:Чахлій\n</Ukrainian Translation>\n<Korean Translation>\n[name]:짚단이\n</Korean Translation>",
+    "profile": ""
+  },
+  {
+    "id": 4,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER3-player3",
+    "classId": 5,
+    "equips": [
+      5,
+      7,
+      5,
+      3,
+      0
+    ],
+    "faceIndex": 2,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Kandich",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Kandich\n[profile]:Will kill for gold.\n</English Translation>\n<Russian Translation>\n[name]:Кандич\n[profile]:Готов резать глотки за золото.\n</Russian Translation>\n<Polish Translation>\n[name]:Kandich\n[profile]:Zabije za złoto.\n</Polish Translation>\n<Japanese Translation>\n[name]:カンディック\n[profile]:金のためなら殺せる。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Cándido\n[profile]:Matará por oro.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Kandich\n[profile]:Mata por ouro.\n</BR-PT Translation>\n<German Translation>\n[name]:Kandich\n[profile]:Würde für Gold töten.\n</German Translation>\n<Ukrainian Translation>\n[name]:Кандіх\n[profile]:Вбиватиме за гроші.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:칸디치\n[profile]:돈이라면 사람도 죽인다.\n</Korean Translation>",
+    "profile": "Zabíja za peniaze."
+  },
+  {
+    "id": 5,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER4-player4",
+    "classId": 3,
+    "equips": [
+      5,
+      7,
+      5,
+      6,
+      0,
+      null,
+      12
+    ],
+    "faceIndex": 3,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 99,
+    "name": "Adam",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Adam\n[profile]:Renowned inquisitor. Clapped many criminals in irons.\n</English Translation>\n<Russian Translation>\n[name]:Адам\n[profile]:Ведущий инквизитор в Венгрии.\n</Russian Translation>\n<Polish Translation>\n[name]:Adam\n[profile]:Znany inkwizytor. Czołowy śledczy na Węgrzech.\n</Polish Translation>\n<Japanese Translation>\n[name]:アダム\n[profile]:審問官。 多くの犯罪者を牢に送った。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Adán\n[profile]:Inquisidor de renombre.\nCapaz de atrapar a cualquier malhechor.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Adam\n[profile]:Renomado inquisidor. Prendeu inúmeros criminosos.\n</BR-PT Translation>\n<German Translation>\n[name]:Adam\n[profile]:Berühmter Inquisitor. Legte schon vielen üblen Gesellen die Ketten an.\n</German Translation>\n<Ukrainian Translation>\n[name]:Адам\n[profile]:Відомий угорський інквізитор, що зловив чимало винуватців.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:아담\n[profile]:이름난 심문관. 숱한 범죄자를 쇠사슬에 묶었다.\n</Korean Translation>",
+    "profile": "Popredný kriminálny vyšetrovateľ v Uhorsku."
+  },
+  {
+    "id": 6,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QOZRAN-ozran",
+    "classId": 2,
+    "equips": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "faceIndex": 5,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Jebo",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Numbnut\n[profile]:Drowned in booze. 'Tis a wonder he still stands.\n</English Translation>\n<Russian Translation>\n[name]:Пьянчуга\n[profile]:Несусветный дурачина.\nУдивительно, что всё ещё держится на ногах.\n</Russian Translation>\n<Polish Translation>\n[name]:Tłuk\n[profile]:Tłuk zupełny. Cud, że stoi na nogach.\n</Polish Translation>\n<Japanese Translation>\n[name]:アホ\n[profile]:飲み過ぎてる。 まだ立てられる事が奇跡。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Calamocano\n[profile]:Exuda alcohol. Es un milagro que siga en pie.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Parvalhão\n[profile]:Afoga-se na bebida. É de se admirar que ainda consiga ficar de pé.\n</BR-PT Translation>\n<German Translation>\n[name]:Dumpfbacke\n[profile]:In Alkohol ertrunken. Ein Wunder dass er überhaupt noch stehen kann.\n</German Translation>\n<Ukrainian Translation>\n[name]:Довбень\n[profile]:Дубуватий п’яниця. Дивно, що він ще на ногах тримається.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:얼간이\n[profile]:술독에 빠져 산다. 아직 두 발로 서 있는 게 용하다.\n</Korean Translation>",
+    "profile": "Gluptak zglupeny. Div, že na nohách stojí."
+  },
+  {
+    "id": 7,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPAULAA-paulaa",
+    "classId": 6,
+    "equips": [
+      1,
+      0,
+      0,
+      10,
+      4
+    ],
+    "faceIndex": 1,
+    "faceName": "hrdinovia",
+    "traits": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value": 1.3
+      },
+      {
+        "code": 21,
+        "dataId": 2,
+        "value": 1.2
+      },
+      {
+        "code": 21,
+        "dataId": 3,
+        "value": 1.8
+      }
+    ],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Paula",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Pauli\n[profile]:Cultist leader\n</English Translation>\n<Russian Translation>\n[name]:Паула \n[profile]:Предводительница культистов.\n</Russian Translation>\n<Polish Translation>\n[name]:Paula\n[profile]:Przywódczyni kultystów\n</Polish Translation>\n<Japanese Translation>\n[name]:パウラ\n[profile]:カルトのリーダー\n</Japanese Translation>\n<Spanish Translation>\n[name]:Paula\n[profile]:Líder cultista\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Paula\n[profile]:Líder cultista\n</BR-PT Translation>\n<German Translation>\n[name]:Pauli\n[profile]:Kultistenanführer\n</German Translation>\n<Ukrainian Translation>\n[name]:Паула\n[profile]:Лідер сектантів.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:파울리\n[profile]:사교의 우두머리\n</Korean Translation>",
+    "profile": "Vodkyňa kultistov."
+  },
+  {
+    "id": 8,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER6-player6",
+    "classId": 7,
+    "equips": [
+      5,
+      1,
+      5,
+      6,
+      8,
+      0
+    ],
+    "faceIndex": 3,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Zbrojnoš",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Man at arms\n[profile]:Warrior in the service of the lord.\n</English Translation>\n<Russian Translation>\n[name]:Воин\n[nickname]:Воин\n[profile]:Воин, служащий лорду.\n</Russian Translation>\n<Polish Translation>\n[name]:Zbrojny\n[profile]:Wojownik w służbie Jaśniepana.\n</Polish Translation>\n<Japanese Translation>\n[name]:戦士\n[profile]:領主に仕える男。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Hombre de armas\n[profile]:Guerrero al servicio del señor.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Homem de armas\n[profile]:Guerreiro a serviço do lorde.\n</BR-PT Translation>\n<German Translation>\n[name]:Waffenknecht\n[profile]:Soldat im Dienste des Landesherrn.\n</German Translation>\n<Ukrainian Translation>\n[name]:Зброєносець\n[profile]:Воїн на службі в пана.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:무장병\n[profile]:영주를 섬기는 전사.\n</Korean Translation>",
+    "profile": "Bojovník slúžiaci zemepánovi."
+  },
+  {
+    "id": 9,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER5-player5",
+    "classId": 8,
+    "equips": [
+      1,
+      7,
+      5,
+      6,
+      0,
+      null,
+      12
+    ],
+    "faceIndex": 7,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Jozef",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Jozef\n[nickname]:Jožo\n[profile]:Lord of these lands.\n</English Translation>\n<Russian Translation>\n[name]:Йозеф\n[nickname]:Jožo\n[profile]:Лорд этих земель.\n</Russian Translation>\n<Polish Translation>\n[name]:Jozef\n[nickname]:Jožo\n[profile]:Władca tych ziem.\n</Polish Translation>\n<Japanese Translation>\n[name]:ヨゼフ\n[nickname]:Jožo\n[profile]:この地の領主。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Josías\n[nickname]:Josef\n[profile]:Señor de aquestas tierras.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Jozef\n[nickname]:Jožo\n[profile]:Lorde dessas terras.\n</BR-PT Translation>\n<German Translation>\n[name]:Jozef\n[nickname]:Jožo\n[profile]:Herr dieser Lande.\n</German Translation>\n<Ukrainian Translation>\n[name]:Йозеф\n[profile]:Пан цих земель.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:요제프\n[nickname]:요조\n[profile]:이 땅의 영주.\n</Korean Translation>",
+    "profile": "Pán týchto krajov."
+  },
+  {
+    "id": 10,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QNEVIDITELNO-neviditelno",
+    "classId": 1,
+    "equips": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "faceIndex": 0,
+    "faceName": "hrdinovia",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Neviditelny",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:\n[nickname]:\n[profile]:\n</English Translation>\n<Russian Translation>\n[name]:Невидимое\n</Russian Translation>\n<Ukrainian Translation>\n[name]:Незримий\n</Ukrainian Translation>",
+    "profile": ""
+  },
+  {
+    "id": 11,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QSTRAZOF-strazof",
+    "classId": 6,
+    "equips": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "faceIndex": 0,
+    "faceName": "",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Kultisto",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:\n[nickname]:\n[profile]:\n</English Translation>\n<Russian Translation>\n[name]:Культист\n</Russian Translation>\n<Ukrainian Translation>\n[name]:Сектант\n</Ukrainian Translation>",
+    "profile": ""
+  },
+  {
+    "id": 12,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPLAYER6-player6",
+    "classId": 7,
+    "equips": [
+      5,
+      1,
+      5,
+      6,
+      4
+    ],
+    "faceIndex": 2,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Zbrojnoš",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Man-at-arms\n[profile]:Warrior in the service of the lord.\n</English Translation>\n<Russian Translation>\n[name]:Воин\n[profile]:Воин, служащий лорду.\n</Russian Translation>\n<Polish Translation>\n[name]:Zbrojny\n[profile]:Wojownik w służbie Jaśniepana.\n</Polish Translation>\n<Japanese Translation>\n[name]:戦士\n[profile]:領主に仕える戦士。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Hombre de armas\n[profile]:Guerrero al servicio del señor.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Homem de armas\n[profile]:Guerreiro a serviço do lorde.\n</BR-PT Translation>\n<German Translation>\n[name]:Waffenknecht\n[profile]:Soldat im Dienste des Landesherrn.\n</German Translation>\n<Ukrainian Translation>\n[name]:Зброєносець\n[profile]:Воїн на службі в пана.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:무장병\n[profile]:영주를 섬기는 전사.\n</Korean Translation>",
+    "profile": "Bojovník slúžiaci zemepánovi."
+  },
+  {
+    "id": 13,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QKULKEK-kulkek",
+    "classId": 6,
+    "equips": [
+      1,
+      1,
+      2,
+      0,
+      4
+    ],
+    "faceIndex": 4,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Ňuma",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:\n[nickname]:\n[profile]:\n</English Translation>\n<Russian Translation>\n[name]:Елдасий\n</Russian Translation>\n<Japanese Translation>\n[name]:ヌーマ\n</Japanese Translation>\n<German Translation>\n[name]:Leyken\n</German Translation>\n<Ukrainian Translation>\n[name]:Пуцька\n</Ukrainian Translation>\n<Korean Translation>\n[name]:멍충이\n</Korean Translation>",
+    "profile": ""
+  },
+  {
+    "id": 14,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QPES-pes",
+    "classId": 9,
+    "equips": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "faceIndex": 5,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Nora",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Nora\n[profile]:Good girl.\n</English Translation>\n<Russian Translation>\n[name]:Нора\n[profile]:Хорошая девочка.\n</Russian Translation>\n<Polish Translation>\n[name]:Nora\n[profile]:Dobra psina.\n</Polish Translation>\n<Japanese Translation>\n[name]:ノラ\n[profile]:お利口さん。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Nora\n[profile]:Buena chica.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Nora\n[profile]:Boa menina.\n</BR-PT Translation>\n<German Translation>\n[name]:Nora\n[profile]:Gutes Mädchen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Нора\n[profile]:Хороша дівчинка.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:노라\n[profile]:착한 개.\n</Korean Translation>",
+    "profile": "Dobrá fena."
+  },
+  {
+    "id": 15,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QIDA-ida",
+    "classId": 10,
+    "equips": [
+      5,
+      0,
+      0,
+      6,
+      0,
+      null,
+      0
+    ],
+    "faceIndex": 6,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Ida",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Ida\n[profile]:Necessity makes men vicious \nas hunger drives wolves from the woods.\n\n</English Translation>\n<Russian Translation>\n[name]:Ида\n[profile]:Нужда делает из людей воров, а голод гонит волков из лесу.\n\n</Russian Translation>\n<Polish Translation>\n[name]:Ida\n[profile]:Niedostatek czyni z ludzi łotrów, \na wilki z lasu wypędza głód.\n\n</Polish Translation>\n<Japanese Translation>\n[name]:イーダ\n[profile]:人間は生き残るために凶暴になる。 \nas オオカミは空腹になれば森を出る。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Ida\n[profile]:La necesidad hace despiadado al hombre, \nasí como el hambre hace salir al lobo del bosque.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ida\n[profile]:A necessidade faz dos homens cruéis \ntal como a fome expulsa os lobos da floresta.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Ida\n[profile]:Notwendigkeit macht den Menschen zur Bestie \nwie Hunger den Wolf aus dem Wald heraustreibt.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Іда\n[profile]:Як голод виганяє вовків з лісу, так і нужда робить з людей звірів.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:이다\n[profile]:굶주림이 늑대를 숲에서 몰아내듯\n궁핍은 사람을 악하게 만든다.\n</Korean Translation>",
+    "profile": "Núdza z ľudí lotrov činí, a vlky ženie z lesa hlad."
+  },
+  {
+    "id": 16,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QVALER-valer",
+    "classId": 10,
+    "equips": [
+      1,
+      1,
+      5,
+      0,
+      4,
+      0,
+      0
+    ],
+    "faceIndex": 7,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Valér",
+    "nickname": "",
+    "note": "\n<Russian Translation>\n[name]:Валерий\n[profile]:Торговец кахвой.\n</Russian Translation>\n<Polish Translation>\n[name]:Valér\n[profile]:Handlarz qahwah\n</Polish Translation>\n<Japanese Translation>\n[name]:ヴァレル\n</Japanese Translation>\n<Ukrainian Translation>\n[name]:Валер\n[profile]:Купець кави.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:발레르\n</Korean Translation>",
+    "profile": "Priekupník s qahwah."
+  },
+  {
+    "id": 17,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "QKULKEK-kulkek",
+    "classId": 6,
+    "equips": [
+      1,
+      1,
+      2,
+      0,
+      4
+    ],
+    "faceIndex": 4,
+    "faceName": "beast",
+    "traits": [],
+    "initialLevel": 1,
+    "maxLevel": 2,
+    "name": "Pindžur",
+    "nickname": "",
+    "note": "<English Translation>\n[name]:Bucket\n</English Translation>\n<Russian Translation>\n[name]:Пинджур\n</Russian Translation>\n<Polish Translation>\n[name]:Pindżur\n</Polish Translation>\n<Japanese Translation>\n[name]:バケット\n</Japanese Translation>\n<Spanish Translation>\n[name]:Pinjur\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Balde\n</BR-PT Translation>\n<German Translation>\n[name]:Eimer\n</German Translation>\n<Ukrainian Translation>\n[name]:Пінжур\n</Ukrainian Translation>\n<Korean Translation>\n[name]:양동이\n</Korean Translation>",
+    "profile": ""
+  },
+  {
+    "id": 18,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "",
+    "classId": 9,
+    "equips": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "faceIndex": 0,
+    "faceName": "hocico",
+    "traits": [
+      {
+        "code": 43,
+        "dataId": 24,
+        "value": 1
+      },
+      {
+        "code": 43,
+        "dataId": 19,
+        "value": 1
+      },
+      {
+        "code": 43,
+        "dataId": 32,
+        "value": 1
+      },
+      {
+        "code": 14,
+        "dataId": 10,
+        "value": 1
+      }
+    ],
+    "initialLevel": 2,
+    "maxLevel": 99,
+    "name": "Ahriman",
+    "nickname": "",
+    "note": "\n<Russian Translation>\n[name]:Ахриман\n\n</Russian Translation>\n<Polish Translation>\n[name]:Ahriman\n</Polish Translation>\n<Japanese Translation>\n[name]:アーリマン\n</Japanese Translation>\n<Ukrainian Translation>\n[name]:Ахріман\n</Ukrainian Translation>\n<Korean Translation>\n[name]:아리만\n</Korean Translation>",
+    "profile": ""
+  }
+]

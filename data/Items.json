@@ -1,0 +1,1088 @@
+[
+  null,
+  {
+    "id": 1,
+    "animationId": 125,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Delikátny nápoj ozdravujúceho charakteru.",
+    "effects": [
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 0.15,
+        "value2": 60
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 176,
+    "itypeId": 1,
+    "name": "Slivkové víno",
+    "note": "<English Translation>\n[name]:Plum wine\n[description]:Delicate drink of a healing sort.\n</English Translation>\n<Russian Translation>\n[name]:Сливовица\n[description]:Изысканный напиток с лечебными свойствами.\n</Russian Translation>\n<Polish Translation>\n[name]:Wino śliwkowe\n[description]:Delikatny napój o właściwościach leczniczych.\n</Polish Translation>\n<Japanese Translation>\n[name]:プラムワイン\n[description]:傷を治す繊細な飲料。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Vino tinto\n[description]:Primorosa bebida con propiedades curativas.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Vinho de ameixa\n[description]:Bebida curativa delicada.\n</BR-PT Translation>\n<German Translation>\n[name]:Pflaumenwein\n[description]:Delikates Getränk mit heilendem Effekt.\n</German Translation>\n<Ukrainian Translation>\n[name]:Сливове вино\n[description]:Ніжний напій із цілющими властивостями.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:자두술\n[description]:몸을 낫게 하는 섬세한 술.\n</Korean Translation>",
+    "occasion": 0,
+    "price": 25,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 2,
+    "animationId": 0,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Doplňuje zásoby. Nemožno použiť počas boja. \nMunícia, náhradné nity, remene, svätená voda. ",
+    "effects": [
+      {
+        "code": 12,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 209,
+    "itypeId": 1,
+    "name": "Vreco zásob",
+    "note": "<English Translation>\n[name]:Toolkit\n[description]:Restocks Tools. Cannot be used in battle.\n</English Translation>\n<Russian Translation>\n[name]:Мешок с припасами\n[description]:Пополняет припасы. Невозможно использовать в бою.\nСнаряжение, запасные заклёпки, ремни, святая вода.\n</Russian Translation>\n<Polish Translation>\n[name]:Zestaw narzędzi\n[description]:Uzupełnia zasoby. Nie można użyć podczas walki.\n</Polish Translation>\n<Japanese Translation>\n[name]:ツールキット\n[description]:マナを補充する。 バトルでは使用できない。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Utillaje\n[description]:Reabastece el utillaje. No puede utilizarse en combate.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Conjunto de ferramentas\n[description]:Reabastece ferramentas. Não pode ser usado em batalha.\n</BR-PT Translation>\n<German Translation>\n[name]:Werkzeugkasten\n[description]:Füllt Werkzeug wieder auf. Kann nicht im Kampf genutzt werden.\n</German Translation>\n<Ukrainian Translation>\n[name]:Мішок із припасами\n[description]:Амуніція, запасні клепки, ремені, свята вода. \nВсе щоб поповнити припаси. Але не під час бою.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:보급 자루\n[description]:도구를 보충한다. 전투 중에는 쓸 수 없다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 25,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 3,
+    "animationId": 131,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Odstráni všetky neduhy. Krvácanie, hlavybôľ, mrákoty; \nvšetko zaženie. Zavše tiež posilní.",
+    "effects": [
+      {
+        "code": 34,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 3,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 34,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 4,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 5,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 7,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 9,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 22,
+        "dataId": 10,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 31,
+        "dataId": 3,
+        "value1": 5,
+        "value2": 0
+      },
+      {
+        "code": 31,
+        "dataId": 2,
+        "value1": 5,
+        "value2": 0
+      },
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 0.1,
+        "value2": 0
+      },
+      {
+        "code": 21,
+        "dataId": 8,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 180,
+    "itypeId": 1,
+    "name": "Zákys",
+    "note": "<English Translation>\n[name]:Sour cream \n[description]:Cures all ailments. Bleeding, headaches, etc.\n</English Translation>\n<Russian Translation>\n[name]:Сметана\n[description]:Избавляет от всех отрицательных эффектов. Кровотечение, головная боль,\nтоска - она прогонит всё. Также делает вас сильнее.\n</Russian Translation>\n<Polish Translation>\n[name]:Kwaśne mleko\n[description]:Usuwa wszystkie negatywne efekty. Krwawienie, ból głowy, itd.\n</Polish Translation>\n<Japanese Translation>\n[name]:サワークリーム\n[description]:出血や頭痛等、 全てのステータス異常を治す。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Crema agria \n[description]:Cura todos los males. Hemorragias, jaquecas, etc.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Coalhada \n[description]:Cura todas as doenças. Hemorragia, dores de cabeça, etc.\n</BR-PT Translation>\n<German Translation>\n[name]:Sauerrahm \n[description]:Heilt sämtliche Beschwerden. Verbluten, Kopfschmerzen, etc.\n</German Translation>\n<Ukrainian Translation>\n[name]:Кефір\n[description]:Знімає всі недуги. Кровотечу, головний біль, запаморочення; \nмов рукою зніме. Так ще й зміцнить.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:시큼한 크림\n[description]:출혈, 두통 등 모든 상태 이상을 고친다.\n</Korean Translation>",
+    "occasion": 0,
+    "price": 50,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 4,
+    "animationId": 16,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "b.mhp / 2",
+      "type": 0,
+      "variance": 50
+    },
+    "description": "Postaví na nohy aj mŕtveho. Drahocenná tekutina. \nSlúži k oživeniu druha.",
+    "effects": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 0.35,
+        "value2": 55
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 179,
+    "itypeId": 1,
+    "name": "Alpa",
+    "note": "<English Translation>\n[name]:Alpa\n[description]:Can raise the dead. Precious liquid.\n\n</English Translation>\n<Russian Translation>\n[name]:Альпа\n[description]:Поднимает на ноги даже мертвого. Драгоценная жидкость. \nСлужит для возрождения друга.\n</Russian Translation>\n<Polish Translation>\n[name]:Amol\n[description]:Postawi na nogi nawet martwego. Drogocenny napój.\nSłuży do wskrzeszania<br> przyjaciół.\n</Polish Translation>\n<Japanese Translation>\n[name]:アルパ\n[description]:仲間を復活させる。 貴重な液体だ。 \n\n</Japanese Translation>\n<Spanish Translation>\n[name]:Alpa\n[description]:Capaz de levantar un muerto. Es un elixir.\n\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Alpa\n[description]:Ergue até defunto. Líquido precioso.\n\n</BR-PT Translation>\n<German Translation>\n[name]:Alpa\n[description]:Kann einen Toten wiederaufwecken. Wertvolles kleines Fläschchen.\n\n</German Translation>\n<Ukrainian Translation>\n[name]:Альпа\n[description]:Навіть мертві встануть на ноги. Дорогоцінна рідина. \nЗгодиться якщо треба оживити когось.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:알파\n[description]:죽은 자를 일으킬 수 있다. 귀한 물약.\n</Korean Translation>",
+    "occasion": 0,
+    "price": 50,
+    "repeats": 1,
+    "scope": 9,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 5,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Kľúč, ktohovie od jakej zámky.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 195,
+    "itypeId": 2,
+    "name": "Kľúč strážnika",
+    "note": "<English Translation>\n[name]:Guard's key\n[description]:A key, God knows for which lock.\n</English Translation>\n<Russian Translation>\n[name]:Ключ стражника\n[description]:Ключ, правда, кто его знает от чего.\n</Russian Translation>\n<Polish Translation>\n[name]:Klucz strażnika\n[description]:Klucz. Bóg jeden wie do jakiego zamka.\n</Polish Translation>\n<Japanese Translation>\n[name]:兵の鍵\n[description]:鍵。 何の鍵か謎だが。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Llave del guardia\n[description]:Una llave, sabe Dios para qué cerradura.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Chave da guarda\n[description]:Uma chave, só Deus sabe o que ela abre.\n</BR-PT Translation>\n<German Translation>\n[name]:Wächterschlüssel\n[description]:Ein Schlüssel für wer weiß welches Schloss.\n</German Translation>\n<Ukrainian Translation>\n[name]:Ключ сторожа\n[description]:Ключ від хто його знає якого замка.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:경비병의 열쇠\n[description]:열쇠. 어느 자물쇠 건지는 하느님만 아신다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 6,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Chyža stojí pred hradom.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 195,
+    "itypeId": 2,
+    "name": "Kľúč od chyže",
+    "note": "<English Translation>\n[name]:Key to cottage\n[description]:The cottage stands in front of the castle.\n</English Translation>\n<Russian Translation>\n[name]:Ключ от хижины\n[description]:Ключ от хижины перед замком.\n</Russian Translation>\n<Polish Translation>\n[name]:Klucz do chatki\n[description]:Chatka znajduje się tuż przed zamkiem.\n</Polish Translation>\n<Japanese Translation>\n[name]:貸別荘の鍵\n[description]:貸別荘はお城の前にある。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Llave de la caseta\n[description]:De la caseta frente al castillo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Chave da cabana\n[description]:A cabana fica em frente ao castelo.\n</BR-PT Translation>\n<German Translation>\n[name]:Schlüssel zur Hütte\n[description]:Die Hütte steht vor der Burg.\n</German Translation>\n<Ukrainian Translation>\n[name]:Ключ від хатини\n[description]:Тої що стоїть перед замком.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:오두막 열쇠\n[description]:오두막은 성 앞에 있다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 7,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Kľúč od zbrojnice pod farou.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 195,
+    "itypeId": 2,
+    "name": "Kľúč farára",
+    "note": "<English Translation>\n[name]:Key from priest\n[description]:Leads to an armory beneath the church.\n</English Translation>\n<Russian Translation>\n[name]:Ключ священника\n[description]:Ключ от оружейной под церковью.\n</Russian Translation>\n<Polish Translation>\n[name]:Klucz od kapłana\n[description]:Prowadzi do zbrojowni pod kościołem.\n</Polish Translation>\n<Japanese Translation>\n[name]:神官の鍵\n[description]:教会の下にある武器庫の鍵。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Llave del cura\n[description]:De la armería bajo la iglesia.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Chave do padre\n[description]:Abre o arsenal sob a igreja.\n</BR-PT Translation>\n<German Translation>\n[name]:Schlüssel des Priesters\n[description]:Führt zu einem Arsenal unter der Kirche.\n</German Translation>\n<Ukrainian Translation>\n[name]:Ключ священника\n[description]:Ключ від зброярні під храмом.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:신부의 열쇠\n[description]:성당 아래 무기고로 통한다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 8,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 182,
+    "itypeId": 2,
+    "name": "Nádherný obraz",
+    "note": "<Korean Translation>\n[name]:아름다운 그림\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 9,
+    "animationId": 0,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Poživeň pre mocného mládenca.\n+1 útok navždy.",
+    "effects": [
+      {
+        "code": 42,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 227,
+    "itypeId": 1,
+    "name": "Lekvár",
+    "note": "<English Translation>\n[name]:Jam\n[description]:Food for a mighty man.\n+1 Attack permanently.\n</English Translation>\n<Russian Translation>\n[name]:Варенье\n[description]:Полезно для мощного юноши.\n+1 к атаке навсегда.\n</Russian Translation>\n<Polish Translation>\n[name]:Powidła\n[description]:Pożywienie dla silnego młodzieńca.\nZapewnia +1 do ataku na stałe.\n</Polish Translation>\n<Japanese Translation>\n[name]:ジャム\n[description]:強い男向きの食べ物。 \n力＋１。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Confitura\n[description]:Comida de triunfadores.\n+1 de ataque permanentemente.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Geleia\n[description]:Comida para um homem poderoso.\n+1 de Ataque permanente.\n</BR-PT Translation>\n<German Translation>\n[name]:Marmelade\n[description]:Essen für einen mächtigen Mann.\n+1 Angriff, permanent.\n</German Translation>\n<Ukrainian Translation>\n[name]:Леквар\n[description]:Їжа дужого парубка.\n+1 до атаки назавжди.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:잼\n[description]:힘센 사내의 음식.\n공격 영구 +1.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 10,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Strhol si jej ju, než ťa dobila potvora.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 178,
+    "itypeId": 2,
+    "name": "Zlodejkyna kapucňa",
+    "note": "<English Translation>\n[name]:Hood\n[description]:Snatched from the thief, before you\nwere knocked out.\n</English Translation>\n<Russian Translation>\n[name]:Капюшон вора\n[description]:Сорван с воровки, пока она давала дёру.\n</Russian Translation>\n<Polish Translation>\n[name]:Czapka złodziejki\n[description]:Zabrałeś ją złodziejce, zanim położyła cię na deski.\n</Polish Translation>\n<Japanese Translation>\n[name]:フード\n[description]:意識を失う前に泥棒から盗んだ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Capucha\n[description]:Arrebatada a la ladrona antes de ser noqueado.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Capuz\n[description]:Arrancado da ladra, antes de\nderrubarem você.\n</BR-PT Translation>\n<German Translation>\n[name]:Kapuze\n[description]:Von der Diebin gestohlen, Bevor \nsie Euch bewusstlos schlug.\n</German Translation>\n<Ukrainian Translation>\n[name]:Каптур злодійки\n[description]:Ви зірвали його з неї перш ніж ця почвара \nвибила вас з колії.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:두건\n[description]:정신을 잃기 전에\n도둑에게서 낚아챘다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 11,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Od veže pri nevestinci.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 195,
+    "itypeId": 2,
+    "name": "Mlynárov kľúč",
+    "note": "<English Translation>\n[name]:Miller's key\n[description]:From the tower near the bathhouse.\n</English Translation>\n<Russian Translation>\n[name]:Ключ мельника\n[description]:От башни возле борделя.\n</Russian Translation>\n<Polish Translation>\n[name]:Klucz młynarza\n[description]:Od wieży nieopodal łaźni.\n</Polish Translation>\n<Japanese Translation>\n[name]:粉屋の鍵\n[description]:売春宿の近くの塔で見つけた。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Llave del molino\n[description]:Del molino cerca de la casa de baños.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Chave do moleiro\n[description]:Da torre perto da casa de banhos.\n</BR-PT Translation>\n<German Translation>\n[name]:Schlüssel des Müllers\n[description]:Führt zum Turm nahe des Bordells.\n</German Translation>\n<Ukrainian Translation>\n[name]:Ключ мірошника\n[description]:Від вежі, що при будинку розпусти.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:방앗간지기의 열쇠\n[description]:목욕탕 근처 탑의 열쇠.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 12,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Zemepán ti zveril túto listinu. \nDostať sa musí do rúk richtára.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 185,
+    "itypeId": 2,
+    "name": "Listina",
+    "note": "<English Translation>\n[name]:Letter\n[description]:Letter the lord gave you.\nIt must reach burgomaster in the town.\n</English Translation>\n<Russian Translation>\n[name]:Письмо\n[description]:Это письмо дал вам лорд. \nОно должно быть передано бургомистру.\n</Russian Translation>\n<Polish Translation>\n[name]:List\n[description]:Jaśniepan ci go dał.\n Musi dotrzeć do wójta.\n</Polish Translation>\n<Japanese Translation>\n[name]:手紙\n[description]:領主に貰った手紙。 \n村長に持って行こう。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Carta\n[description]:Carta del señor.\nHa de hacérsele llegar al burgomaestre.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Carta\n[description]:Carta que o lorde lhe deu.\nDeve ser entregue ao burgomestre na cidade.\n</BR-PT Translation>\n<German Translation>\n[name]:Brieg\n[description]:Brief des Landesherrn.\nEr sollte schleunigst den Bürgermeister im Städtchen erreichen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Грамота\n[description]:Довірена вам Паном. \nВона повинна потрапити в руки війту.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:서신\n[description]:영주가 건넨 서신.\n읍내의 촌장에게 전해야 한다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 13,
+    "animationId": 0,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Ovocie z južných krajov Uhorska. \n+1 do zásob navždy.",
+    "effects": [
+      {
+        "code": 42,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 12,
+        "dataId": 0,
+        "value1": 0.12,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 186,
+    "itypeId": 1,
+    "name": "Figa",
+    "note": "<English Translation>\n[name]:Fig\n[description]:Sweet fruit from the South.\n+1 Tools permanently.\n</English Translation>\n<Russian Translation>\n[name]:Смоковница\n[description]:Фрукт из южных земель Венгрии. \n+1 к припасам навсегда.\n</Russian Translation>\n<Polish Translation>\n[name]:Figa\n[description]:Słodki owoc z południa.\nZapewnia +1 zasobów na stałe.\n</Polish Translation>\n<Japanese Translation>\n[name]:イチジク\n[description]:南からの甘い果物。 マナ\n＋１。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Higo\n[description]:Dulce fruta del sur.\n+1 de utillaje permanente.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Figo\n[description]:Fruta doce vinda do Sul.\n+1 de Ferramentas permanente.\n</BR-PT Translation>\n<German Translation>\n[name]:Feigen\n[description]:Süße Frucht des Südens.\n+1 Werkzeug, permanent.\n</German Translation>\n<Ukrainian Translation>\n[name]:Фіга\n[description]:Фрукт із південних регіонів Угорщини.\n+1 до припасів назавжди.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:무화과\n[description]:남쪽에서 온 달콤한 과일.\n도구 영구 +1.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 14,
+    "animationId": 23,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 2,
+      "formula": "60",
+      "type": 1,
+      "variance": 20
+    },
+    "description": "Výbušnina.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 187,
+    "itypeId": 1,
+    "name": "Delobuch",
+    "note": "<English Translation>\n[name]:Petard \n[description]:Does what you'd expect.\n</English Translation>\n<Russian Translation>\n[name]:Петарда \n[description]:Взрывоопасна.\n</Russian Translation>\n<Polish Translation>\n[name]:Petarda \n[description]:Wybucha.\n</Polish Translation>\n<Japanese Translation>\n[name]:小型爆弾\n[description]:爆発する。 当たり前だろ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Petardo \n[description]:Hace lo que cabría esperar.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Petardo \n[description]:Faz o que se espera.\n</BR-PT Translation>\n<German Translation>\n[name]:Petarde \n[description]:Tut was man erwarten könnte.\n</German Translation>\n<Ukrainian Translation>\n[name]:Петарда\n[description]:Вибухівка.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:폭약\n[description]:예상하는 그대로의 일을 한다.\n</Korean Translation>",
+    "occasion": 1,
+    "price": 0,
+    "repeats": 1,
+    "scope": 2,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 15,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Čudesné osmažené kôstky.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 294,
+    "itypeId": 2,
+    "name": "Zvláštne zrná",
+    "note": "<English Translation>\n[name]:Strange seeds\n[description]:Brown roasted beans.\n</English Translation>\n<Russian Translation>\n[name]:Странные зёрна\n[description]:Чудные жареные зёрнышки.\n</Russian Translation>\n<Polish Translation>\n[name]:Dziwne nasiona\n[description]:Brązowe, palone ziarna.\n</Polish Translation>\n<Japanese Translation>\n[name]:変な種\n[description]:焼かれた茶色い豆。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Granos extraños\n[description]:Granos tostados.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Sementes estranhas\n[description]:Feijões marrons torrados.\n</BR-PT Translation>\n<German Translation>\n[name]:Seltsames Korn\n[description]:Braunes, geröstetes Korn.\n</German Translation>\n<Ukrainian Translation>\n[name]:Химерні зерна\n[description]:Чудово просмажене зерно.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:묘한 씨앗\n[description]:볶은 갈색 콩.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 16,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Sušené bylinky od felčiara. ",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 183,
+    "itypeId": 2,
+    "name": "Byliny",
+    "note": "<English Translation>\n[name]:Herbs\n[description]:Dried herbs from the herbalist.\n</English Translation>\n<Russian Translation>\n[name]:Целебные травы\n[description]:Сушёные травы от травника.\n</Russian Translation>\n<Polish Translation>\n[name]:Zioła\n[description]:Suszone zioła prosto od zielarza.\n</Polish Translation>\n<Japanese Translation>\n[name]:薬草\n[description]:薬草学者に貰った乾燥した草。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Hierbas\n[description]:Hierbas secas del herbolario.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ervas\n[description]:Ervas secas do herbalista.\n</BR-PT Translation>\n<German Translation>\n[name]:Kräuter\n[description]:Getrocknete Kräuter vom Wundarzt.\n</German Translation>\n<Ukrainian Translation>\n[name]:Трави\n[description]:Сушені трави від знахаря.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:약초\n[description]:약초꾼에게서 받은 말린 약초.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 17,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Čerstvé sucháre. Tvrdé, že by sa dalo s nimi klince zabíjať.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 184,
+    "itypeId": 2,
+    "name": "Suchare",
+    "note": "<English Translation>\n[name]:Biscuits\n[description]:Firm enough to drive nails with.\n</English Translation>\n<Russian Translation>\n[name]:Сухари\n[description]:Свежие сухари. Достаточно твёрдые, чтобы вбивать ими гвозди.\n</Russian Translation>\n<Polish Translation>\n[name]:Suchary\n[description]:Świeżutkie suchary. Tak twarde, że można nimi gwoździe wbijać.\n</Polish Translation>\n<Japanese Translation>\n[name]:ビスケット\n[description]:焼きたてのビスケット。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Pastitas\n[description]:Recién salidas del horno.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Biscoitos\n[description]:Tão duros que dá para pregar.\n</BR-PT Translation>\n<German Translation>\n[name]:Zwieback\n[description]:Hart genug um Nägel einzuschlagen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Сухарі\n[description]:Свіжі сухарці. Та тверді, що хоч цвяхи ними забивай.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:건빵\n[description]:못도 박을 수 있을 만큼 딱딱하다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 18,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Bodľač, vytrhnutá zo zeme i s koreňami.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 183,
+    "itypeId": 2,
+    "name": "Burinka",
+    "note": "<English Translation>\n[name]:Weeds\n[description]:Plucked in anger from the ground.\n</English Translation>\n<Russian Translation>\n[name]:Трава\n[description]:Чертополох, вырванный из земли с корнями.\n</Russian Translation>\n<Polish Translation>\n[name]:Chwasty\n[description]:Wyrwane z ziemi w złości.\n</Polish Translation>\n<Japanese Translation>\n[name]:雑草\n[description]:地から掘り出された雑草。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Hierbajos\n[description]:Arrancados con rabia del suelo.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Ervas daninhas\n[description]:Arrancadas com raiva do chão.\n</BR-PT Translation>\n<German Translation>\n[name]:Distel\n[description]:In Wut aus der Erde gerissen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Бур’ян\n[description]:Будяк, вирваний із землі з корінням.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:잡초\n[description]:홧김에 땅에서 뽑았다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 19,
+    "animationId": 20,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Obnoví zásoby aj počas boja!",
+    "effects": [
+      {
+        "code": 12,
+        "dataId": 0,
+        "value1": 0,
+        "value2": 10
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 181,
+    "itypeId": 1,
+    "name": "Kaša",
+    "note": "<English Translation>\n[name]:Porridge\n[description]:Will replenish Tools even during battle!\n</English Translation>\n<Russian Translation>\n[name]:Каша\n[description]:Восстанавливает припасы даже во время боя!\n</Russian Translation>\n<Polish Translation>\n[name]:Kasza\n[description]:Odnowi zasoby nawet podczas walki!\n</Polish Translation>\n<Japanese Translation>\n[name]:お粥\n[description]:バトルでもマナを補充する！ \n</Japanese Translation>\n<Spanish Translation>\n[name]:Gachas\n[description]:Repondrán el utillaje incluso en combate.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Mingau\n[description]:Repõe Ferramentas até durante a batalha!\n</BR-PT Translation>\n<German Translation>\n[name]:Haferbrei\n[description]:Stellt Werkzeug sogar während des Kampfes wieder her!\n</German Translation>\n<Ukrainian Translation>\n[name]:Каша\n[description]:Поповнює припаси навіть під час бою!\n</Ukrainian Translation>\n<Korean Translation>\n[name]:죽\n[description]:전투 중에도 도구를 보충한다!\n</Korean Translation>",
+    "occasion": 0,
+    "price": 80,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 20,
+    "animationId": 0,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Svätá voda. +1 útok +1 zásoby +7 života navždy.\nDočasne pridá mnoho života.",
+    "effects": [
+      {
+        "code": 31,
+        "dataId": 0,
+        "value1": 8,
+        "value2": 0
+      },
+      {
+        "code": 31,
+        "dataId": 0,
+        "value1": 8,
+        "value2": 0
+      },
+      {
+        "code": 42,
+        "dataId": 2,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 42,
+        "dataId": 1,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 42,
+        "dataId": 0,
+        "value1": 7,
+        "value2": 0
+      },
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      {
+        "code": 12,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 194,
+    "itypeId": 1,
+    "name": "Posvätnosť",
+    "note": "<English Translation>\n[name]:Sanctifier\n[description]:Holy water. Adds a temporary Life bonus.\nAlso adds +1 Attack, +1 Tools, and +7 Life permanently.\n</English Translation>\n<Russian Translation>\n[name]:Святая вода\n[description]:Святая вода. +1 к атаке, +1 к ресурсам, +7 к здоровью.\nДаёт эффект навсегда. Временно даёт много здоровья.\n</Russian Translation>\n<Polish Translation>\n[name]:Święcidło\n[description]:Woda święcona. Daje tymczasowy bonus do zdrowia.\nZapewnia również na stałe +1 do ataku, +1 do zasobów oraz +7 do zdrowia.\n</Polish Translation>\n<Japanese Translation>\n[name]:聖水\n[description]:聖水。 短時間最大生命力を増やす。 \n永続的に、 力＋１、 マナ＋１、 生命力＋７増加。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Sacramental\n[description]:Agua bendita. Da vida temporalmente.\n+1 de ataque, +1 de utillaje y +7 de vida permanente.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Santificador\n[description]:Água benta. Adiciona um bônus temporário de Vida.\nTambém adiciona +1 de Ataque, +1 de Ferramentas e +7 de Vida permanente.\n</BR-PT Translation>\n<German Translation>\n[name]:Weihwasser\n[description]:Heiliges Wasser. Gibt einen temporären Lebensbonus.\nFügt außerdem +1 Angriff, +1 Werkzeug, und +7 Leben hinzu, permanent.\n</German Translation>\n<Ukrainian Translation>\n[name]:Свята вода\n[description]:Назавжди дає +1 до атаки +1 до припасів та +7 до життя.\nТимчасово значно збільшує його.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:축성수\n[description]:성수. 일시적으로 생명력을 높인다.\n또한 공격 +1, 도구 +1, 생명력 +7 영구 증가.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 21,
+    "animationId": 0,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Nebolo chlapa, čo by nad pálinkou vyhral.\n+5 života na furt.",
+    "effects": [
+      {
+        "code": 42,
+        "dataId": 0,
+        "value1": 5,
+        "value2": 0
+      },
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 0.05,
+        "value2": 0
+      }
+    ],
+    "hitType": 0,
+    "iconIndex": 177,
+    "itypeId": 1,
+    "name": "Orechovica",
+    "note": "<English Translation>\n[name]:Liquor\n[description]:No man has bested liquor.\n+5 Life permanently.\n</English Translation>\n<Russian Translation>\n[name]:Ореховица\n[description]:Нет на свете мужика, что победил бы палинку.\n+5 к здоровью навсегда.\n</Russian Translation>\n<Polish Translation>\n[name]:Orzechówka\n[description]:Jeszcze żaden człowiek nie wygrał walki z bimbrem.\nZapewnia +5 zdrowia na stałe.\n</Polish Translation>\n<Japanese Translation>\n[name]:密造酒\n[description]:密造酒に勝つ男なんていない。 \n生命力＋５。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Vino peleón\n[description]:No hay quien pueda con aquesta bebida.\n+5 de vida permanente.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Licor\n[description]:Nenhum homem superou o licor.\n+5 de Vida permanente.\n</BR-PT Translation>\n<German Translation>\n[name]:Schnaps\n[description]:Kein Mann besiegte je den Schnaps.\n+5 Leben, permanent.\n</German Translation>\n<Ukrainian Translation>\n[name]:Горіхова настоянка\n[description]:Не було хлопа, який би встояв проти самогону.\nНазавжди дає +5 до життя.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:호두술\n[description]:호두술을 이긴 사내는 없다.\n생명력 영구 +5.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 22,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Vecheť, doviazal si ho riadne. Už sa nepohne.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 178,
+    "itypeId": 2,
+    "name": "Zviazaný kultista",
+    "note": "<English Translation>\n[name]:Bound cultist\n[description]:Dick, rightly tied up. He shan't budge.\n</English Translation>\n<Russian Translation>\n[name]:Связанный культист\n[description]:Залупий, хорошо связанный. Он не пошевельнётся \n</Russian Translation>\n<Polish Translation>\n[name]:Związany kultysta\n[description]:Wrzód, ciasno związany. Ani drgnie. \n</Polish Translation>\n<Japanese Translation>\n[name]:縛られたカルト信者。 \n[description]:縛られて動けないカルト信者、 リチャード。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Cultista atado\n[description]:Atado y bien atado.\nCostará librarse de aqueste yugo. \n</Spanish Translation>\n<BR-PT Translation>\n[name]:Cultista preso\n[description]:Tico, bem amarrado. Nem se mexe.\n</BR-PT Translation>\n<German Translation>\n[name]:Gefesselter Kulstist\n[description]:Aya, fachmännisch verpackt. Entfliehen wird er nicht.\n</German Translation>\n<Ukrainian Translation>\n[name]:Зв’язаний сектант\n[description]:Цюцюрка, міцно зв’язаний. Більше не ворухнеться.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:묶인 사교도\n[description]:짚단이. 단단히 묶였다. 꼼짝 못 한다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 23,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Drevoryt zobrazujúci nečestné aktivity.\nToto nie je pohľad pre správneho kresťana.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 211,
+    "itypeId": 2,
+    "name": "Sprostý obrázoček",
+    "note": "<English Translation>\n[name]:Engraving\n[description]:'Tis no sight for a proper Christian.\n</English Translation>\n<Russian Translation>\n[name]:Непристойная картина\n[description]:Гравюра, изображающая акт нечестивства.\nЭто не то, на что стоит смотреть истинному христианину. \n</Russian Translation>\n<Polish Translation>\n[name]:Sprośny obrazek\n[description]:Drzeworyt przedstawiający niegodziwe czyny. Nie dla prawowitego chrześcijanina. \n</Polish Translation>\n<Japanese Translation>\n[name]:エロい絵画\n[description]:善良なキリスト教徒はこんな絵を見るべきじゃない。  \n</Japanese Translation>\n<Spanish Translation>\n[name]:Imagen\n[description]:Representa actividades deshonrosas.\nNo es apta para cristianos. \n</Spanish Translation>\n<BR-PT Translation>\n[name]:Gravura\n[description]:Uma visão indigna dos verdadeiros cristãos.\n</BR-PT Translation>\n<German Translation>\n[name]:Mal\n[description]:S'ist nichts was ein gläubiger Christ sehen sollte.\n</German Translation>\n<Ukrainian Translation>\n[name]:Бридка картинка\n[description]:Дереворит, що зображає злі діяння.\nЗображення не для очей справжнього християнина.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:판화\n[description]:바른 그리스도인이 볼 물건이 아니다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 24,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Okrem otvoru na nohu ma dieru i na špičke a päte.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 208,
+    "itypeId": 2,
+    "name": "Stara bota",
+    "note": "<English Translation>\n[name]:Old boot\n[description]:Worn out shoe.\n</English Translation>\n<Russian Translation>\n[name]:Старый ботинок\n[description]:Помимо отверстия для ноги, у него дыры на носке и пятке.\n</Russian Translation>\n<Polish Translation>\n[name]:Stary but\n[description]:Znoszony but. \n</Polish Translation>\n<Japanese Translation>\n[name]:古い靴\n[description]:すり減った古い靴。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Bota vieja\n[description]:Muy gastada. \n</Spanish Translation>\n<BR-PT Translation>\n[name]:Bota velha\n[description]:Sapato gasto.\n</BR-PT Translation>\n<German Translation>\n[name]:Alter Stiefel\n[description]:Verbrauchter Schuh.\n</German Translation>\n<Ukrainian Translation>\n[name]:Старий чобіт\n[description]:Окрім отвору для ноги, він також має отвір на носку та п’яті. \n</Ukrainian Translation>\n<Korean Translation>\n[name]:낡은 장화\n[description]:닳아 빠진 신발.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 10,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 25,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Koža stiahnutá z pravej polky Bohdanovo zadku.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 213,
+    "itypeId": 2,
+    "name": "Bohdanovo tetovanie",
+    "note": "<English Translation>\n[name]:Bohdan's tattoo\n[description]:Skin of Bohdan's right buttock.\n</English Translation>\n<Russian Translation>\n[name]:Татуировка Бохдана\n[description]:Кожа, содранная с правой половины задницы Бохдана.\n</Russian Translation>\n<Polish Translation>\n[name]:Tatuaż Bohdana\n[description]:Skóra z prawego półdupka Bohdana.\n</Polish Translation>\n<Japanese Translation>\n[name]:ボフダンのタトゥー\n[description]:ボフダンのお尻からとったタトゥーが書いてある肌。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Tatuaje de Bohdan\n[description]:Piel de la nalga derecha de Bohdan.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Tatuagem de Bohdan\n[description]:Pele da nádega direita de Bohdan.\n</BR-PT Translation>\n<German Translation>\n[name]:Bohdan's Tattoo\n[description]:Haut von Bohdan's rechter Gesäßhälfte.\n</German Translation>\n<Ukrainian Translation>\n[name]:Богданове татуювання\n[description]:Кусок шкіри, здертий з правої половини дупи Богдана.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:보흐단의 문신\n[description]:보흐단의 오른쪽 엉덩이 가죽.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 26,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Drahocenný šperk.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 133,
+    "itypeId": 2,
+    "name": "Zlatý náhrdelník",
+    "note": "<English Translation>\n[name]:Golden necklace\n[description]:Must've cost a fortune.\n</English Translation>\n<Russian Translation>\n[name]:Золотое ожерелье\n[description]:Дорогая штука.\n</Russian Translation>\n<Polish Translation>\n[name]:Złoty naszyjnik\n[description]:Musiał kosztować fortunę.\n</Polish Translation>\n<Japanese Translation>\n[name]:金のネックレス\n[description]:非常に高かっただろう。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Collar de oro\n[description]:Ha de costar una fortuna.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Colar de ouro\n[description]:Deve ter custado uma fortuna.\n</BR-PT Translation>\n<German Translation>\n[name]:Goldenes Halsband\n[description]:Muss ein Vermögen wert sein.\n</German Translation>\n<Ukrainian Translation>\n[name]:Золоте намисто\n[description]:Дорогоцінна прикраса.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:금 목걸이\n[description]:엄청 비쌌을 것이다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 800,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 27,
+    "animationId": 41,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 1,
+      "formula": "a.addState(5); 25",
+      "type": 1,
+      "variance": 40
+    },
+    "description": "Nápoj hodný zbojníckeho kapitána.\nPľuje oheň. Môže ti spôsobiť dočasnú slepotu.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 192,
+    "itypeId": 1,
+    "name": "Frndžalica",
+    "note": "<English Translation>\n[name]:Frndžalica\n[description]:Drink worthy of a bandit captain.\nSpit fire. Known to cause temporary blindness.\n</English Translation>\n<Russian Translation>\n[name]:Фрнджалица\n[description]:Напиток, достойный главаря разбойников.\nПлюйте огнём. Может вызвать временную слепоту.\n</Russian Translation>\n<Polish Translation>\n[name]:Frndžalica\n[description]:Napój godny bandyckiego herszta.\nPozwala pluć ogniem. Może wywołać tymczasową ślepotę.\n</Polish Translation>\n<Japanese Translation>\n[name]:フルンザリカ\n[description]:驚くほど強いアルコール飲料。 \n火を吐くことができる。 一時的に盲目になる可能性がある。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Frndžalica\n[description]:Bebida digna de un capitán bandolero.\nEscupirás fuego. Puede causar ceguera temporal.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Frndžalica\n[description]:Bebida digna do capitão dos bandidos.\nCospe fogo. Famosa por causar cegueira temporária.\n</BR-PT Translation>\n<German Translation>\n[name]:Frndžalica\n[description]:Trunk eines Banditenführers würdig.\nLässt Euch Feuer spucken. Bekannt für das Verursachen von temporärem Erblinden.\n</German Translation>\n<Ukrainian Translation>\n[name]:Фрнджаліца\n[description]:Напій, гідний капітана розбійників.\nПлюйте вогнем. Може призвести до тимчасової сліпоти.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:프른잘리차\n[description]:산적 두목에게 어울리는 술.\n불을 뿜는다. 잠시 눈이 멀기도 한다.\n</Korean Translation>",
+    "occasion": 1,
+    "price": 100,
+    "repeats": 1,
+    "scope": 5,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 28,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Pán Stein Stein, treba ho odviesť domov.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 189,
+    "itypeId": 2,
+    "name": "Žid",
+    "note": "<English Translation>\n[name]:Jew\n[description]:Mister Stein Stein, we must bring him home. \n</English Translation>\n<Russian Translation>\n[name]:Еврей\n[description]:Мистер Штайн Штайн, нужно отвести его домой.\n</Russian Translation>\n<Polish Translation>\n[name]:Żyd\n[description]:Pan Stein Stein, trzeba go odwieźć do domu. \n</Polish Translation>\n<Japanese Translation>\n[name]:ユダヤ人\n[description]:スタイン氏。 町に帰してあげよう。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Judío\n[description]:El señor Stein Stein, hemos de llevarlo a casa. \n</Spanish Translation>\n<BR-PT Translation>\n[name]:Judeu\n[description]:Senhor Stein Stein, devemos levá-lo para casa. \n</BR-PT Translation>\n<German Translation>\n[name]:Jude\n[description]:Mister Stein Stein, wir müssen ihn nach Hause bringen. \n</German Translation>\n<Ukrainian Translation>\n[name]:Жид\n[description]:Пан Штейн Штейн, треба віднести його додому.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:유대인\n[description]:슈타인 슈타인 씨. 집으로 모셔다 드려야 한다. \n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 29,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Vyrvané z hrude príšeri, ktorou kedysi býval Janči.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 293,
+    "itypeId": 2,
+    "name": "Chápadielko",
+    "note": "<English Translation>\n[name]:Tentacle\n[description]:Torn from the beast that used to be Janči.\n</English Translation>\n<Russian Translation>\n[name]:Щупальце\n[description]:Вырвано из груди чудовища, которым когда-то был Янчи.\n</Russian Translation>\n<Polish Translation>\n[name]:Macka\n[description]:Wyrwana z bestii, która kiedyś była Jančim.\n</Polish Translation>\n<Japanese Translation>\n[name]:触手\n[description]:ヤンチだった化け物からとった触手。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Tentáculo\n[description]:Arrancado de la bestia que antes fuera Jacinto.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Tentáculo\n[description]:Arrancado da besta que costumava ser Janči.\n</BR-PT Translation>\n<German Translation>\n[name]:Tentakel\n[description]:Abgerissen vom Biest das einst den Namen Janči trug.\n</German Translation>\n<Ukrainian Translation>\n[name]:Щупальце\n[description]:Вирване з грудей почвари, яка колись була Янчі.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:촉수\n[description]:얀치였던 괴물에게서 뜯어냈다.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 30,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Chudák, donesme ho domov.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 205,
+    "itypeId": 2,
+    "name": "Feri",
+    "note": "<English Translation>\n[name]:Feri\n[description]:Poor sod. Let's bring him home.\n</English Translation>\n<Russian Translation>\n[name]:Фери\n[description]:Бедняга, давайте отведём его домой.\n</Russian Translation>\n<Polish Translation>\n[name]:Feri\n[description]:Biedaczysko. Zabierzmy go do domu.\n</Polish Translation>\n<Japanese Translation>\n[name]:フェリ\n[description]:可哀そうな奴。 町に帰してあげよう。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Feri\n[description]:Pobre diablo. Llevémoslo a casa.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Feri\n[description]:Pobre coitado. Vamos levá-lo para casa.\n</BR-PT Translation>\n<German Translation>\n[name]:Feri\n[description]:Armer Tropf. Lasst ihn uns nach Hause bringen.\n</German Translation>\n<Ukrainian Translation>\n[name]:Фері\n[description]:Бідолаха, віднесемо його додому.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:페리\n[description]:불쌍한 녀석. 집으로 데려가자.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 31,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Hasan Bey, sultánov agent.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 188,
+    "itypeId": 2,
+    "name": "Osman",
+    "note": "<English Translation>\n[name]:Ottoman\n[description]:Hasan Bey, agent of the sultan.\n</English Translation>\n<Russian Translation>\n[name]:Осман\n[description]:Хасан-Бей, агент султана.\n</Russian Translation>\n<Polish Translation>\n[name]:Osman\n[description]:Hasan Bey, agent sułtana.\n</Polish Translation>\n<Japanese Translation>\n[name]:オスマン\n[description]:スルタンの代理人、 ハサン・ベイ。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Otomano\n[description]:Hasan Bey, factótum del sultán.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Otomano\n[description]:Hasan Bey, agente do sultão.\n</BR-PT Translation>\n<German Translation>\n[name]:Osmane\n[description]:Hasan Bey, Agent des Sultans.\n</German Translation>\n<Ukrainian Translation>\n[name]:Осман\n[description]:Осман, агент султана.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:오스만인\n[description]:하산 베이. 술탄의 요원.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 32,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Ucho husitu.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 193,
+    "itypeId": 2,
+    "name": "Ucho husitu",
+    "note": "<English Translation>\n[name]:Ear of a Hussite\n[description]:Ear of a Hussite.\n</English Translation>\n<Russian Translation>\n[name]:Ухо гусита\n[description]:Ухо гусита.\n</Russian Translation>\n<Polish Translation>\n[name]:Ucho husyty\n[description]:Ucho husyty.\n</Polish Translation>\n<Japanese Translation>\n[name]:フス派の耳\n[description]:フス派の耳。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Oreja de un husita\n[description]:Oreja de un husita.\n</Spanish Translation>\n<BR-PT Translation>\n[name]:Orelha de um hussita\n[description]:Orelha de um hussita.\n</BR-PT Translation>\n<German Translation>\n[name]:Ohr eines Hussiten\n[description]:Ohr eines Hussiten.\n</German Translation>\n<Ukrainian Translation>\n[name]:Вухо гусита\n[description]:Вухо гусита\n</Ukrainian Translation>\n<Korean Translation>\n[name]:후스파의 귀\n[description]:후스파의 귀.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 33,
+    "animationId": 0,
+    "consumable": false,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "Nádherný obraz zachycuje prostredie tohoto kraja. \nJak živy.",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 210,
+    "itypeId": 2,
+    "name": "Obraz",
+    "note": "<English Translation>\n[name]:Painting\n[description]:Beautiful picture of this land.\n</English Translation>\n<Russian Translation>\n[name]:Картина\n[description]:Красивая картина, передающая атмосферу этого места. \nСловно живая.\n</Russian Translation>\n<Polish Translation>\n[name]:Obraz\n[description]:Przepiękny obraz tych krain.\\n Jak żywe. \n</Polish Translation>\n<Japanese Translation>\n[name]:絵画\n[description]:この土地を描いた美しい絵画。 \n</Japanese Translation>\n<Spanish Translation>\n[name]:Pintura\n[description]:Hermosa imagen de aquesta tierra. \n</Spanish Translation>\n<BR-PT Translation>\n[name]:Pintura\n[description]:Bela imagem desta terra.\n</BR-PT Translation>\n<German Translation>\n[name]:Gemälde\n[description]:Wundervolles Gemälde dieser Lande.\n</German Translation>\n<Ukrainian Translation>\n[name]:Картина\n[description]:Неймовірної краси образ природи цього регіону. \nНемов живий.\n</Ukrainian Translation>\n<Korean Translation>\n[name]:그림\n[description]:이 땅을 그린 아름다운 그림.\n</Korean Translation>",
+    "occasion": 2,
+    "price": 0,
+    "repeats": 1,
+    "scope": 0,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  },
+  {
+    "id": 34,
+    "animationId": 0,
+    "consumable": true,
+    "damage": {
+      "critical": false,
+      "elementId": 0,
+      "formula": "0",
+      "type": 0,
+      "variance": 20
+    },
+    "description": "",
+    "effects": [],
+    "hitType": 0,
+    "iconIndex": 0,
+    "itypeId": 1,
+    "name": "",
+    "note": "",
+    "occasion": 0,
+    "price": 0,
+    "repeats": 1,
+    "scope": 7,
+    "speed": 0,
+    "successRate": 100,
+    "tpGain": 0
+  }
+]
