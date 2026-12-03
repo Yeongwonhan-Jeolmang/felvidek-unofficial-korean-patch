@@ -41,7 +41,6 @@ Felvidek_Korean/
    - a new `KoreanFontPreload` entry (ON) at the end of the plugin list
 
    If you've changed plugins or plugin settings since sending your `js` folder, **don't copy `plugins.js`**. Make those two changes in the Plugin Manager instead (Option A, Step 2).
-3. **Check for database changes.** The database files in this patch are copies of the versions you sent, with Korean notes added. If you've edited Actors, Items, Skills, etc. since then, **don't overwrite them**. Follow [Option C](#option-c-you-changed-the-database-since-sending-the-files) instead.
 
 ---
 
@@ -111,32 +110,6 @@ Copy the patch's `data`, `fonts` and `js` folders into `www/`. Overwrite when as
 
 Run `Game.exe`, then choose **Options → Language → Korean**.
 
----
-
-## Option C: You changed the database since sending the files
-
-Don't overwrite the 8 database files. Do this instead:
-
-1. Copy everything else as in Option A or B: `Translations.json`, `Korean.json`, `fonts/` and `js/`.
-2. Open each patched database file (e.g. `data/Items.json`) in a text editor.
-3. For each entry, copy its `<Korean Translation> … </Korean Translation>` block.
-4. In the RPG Maker editor, open the same entry in the **Database**, for example Items → Plum Wine.
-5. Paste the block at the end of its **Note** box, after the existing `<Ukrainian Translation>` block.
-
-Example Note block (Actor 1, Pavol):
-
-```
-<Korean Translation>
-[name]:파볼
-[nickname]:팔리
-[profile]:발칸에서 튀르크에 맞선 십자군 원정의 참전 용사.
-</Korean Translation>
-```
-
-> If you only **added** new dialogue since sending the files, the new lines will appear in Slovak when Korean is selected, as they would in any other language. Add them to `Translations.json` under `"Korean"`, or send me the new files and I'll translate them.
-
----
-
 ## Troubleshooting
 
 | Problem | Cause / fix |
@@ -176,7 +149,6 @@ Nanum Myeongjo has the closest stroke weight and the sharpest thick/thin contras
 - **Joke names follow the original Slovak:** Vecheť = **짚단이** (Strawbundle), Ňuma = **멍충이** (Dimwit), Pijak = **술꾼**.
 - **Untranslated on purpose:** Jozef's Hungarian swearing, the Romani lines and the German greeting stay in their original languages, as in the English version.
 - **Word wrap:** 181 long single-line messages got a `<WordWrap>` tag in Korean only, so they don't run past the message window.
-- **Proofreading:** `Korean_review.csv` opens in Excel or Google Sheets. A native Korean proofreader should do a playtest pass before release.
 
 ## Credits & license
 
