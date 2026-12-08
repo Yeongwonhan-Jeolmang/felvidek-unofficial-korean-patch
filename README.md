@@ -152,5 +152,5 @@ Nanum Myeongjo has the closest stroke weight and the sharpest thick/thin contras
 
 ## Credits & license
 
-- Korean translation: Hana Eun-Seo
+- Korean translation: Hana Eun-Seo & Qin Yuji
 - Korean font: **Felvidek Hangul**, modified from **Nanum Myeongjo** © NHN Corporation, licensed under the [SIL Open Font License 1.1](fonts/FelvidekHangul-OFL.txt). It may be bundled with commercial games; keep the license file next to the font.
